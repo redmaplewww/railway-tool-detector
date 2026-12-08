@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>工具识别测试台</title>
+  <link rel="stylesheet" href="/app.css">
+</head>
+<body>
+  <header class="topbar">
+    <div>
+      <p class="eyebrow" id="modelVersion">TOOL VISION / CONNECTING</p>
+      <h1>工具识别测试台</h1>
+    </div>
+    <div class="model-state" id="modelState" aria-live="polite">
+      <span class="status-dot"></span>
+      <span id="modelStateText">正在连接模型</span>
+      <span class="device" id="deviceText">--</span>
+    </div>
+  </header>
+
+  <main class="workspace">
+    <section class="control-panel" aria-label="图片选择与推理控制">
+      <div class="section-title">
+        <div>
+          <span class="step">01</span>
+          <h2>选择测试图片</h2>
+        </div>
+        <button class="icon-button" id="resetButton" type="button" title="清空当前图片" aria-label="清空当前图片">×</button>
+      </div>
+
+      <label class="drop-zone" id="dropZone" for="fileInput">
+        <input id="fileInput" type="file" accept="image/jpeg,image/png,image/webp" hidden>
+        <div class="drop-empty" id="dropEmpty">
+          <span class="upload-mark" aria-hidden="true">＋</span>
+          <strong>拖入图片，或点击选择</strong>
+          <span>JPG / PNG / WebP，最大 30 MB</span>
+        </div>
+        <img id="sourcePreview" alt="待检测图片预览" hidden>
+        <span class="file-name" id="fileName" hidden></span>
+      </label>
+
+      <div class="threshold-control">
+        <div class="control-label">
+          <label for="threshold">候选检测阈值</label>
+        <output id="thresholdValue" for="threshold">0.02</output>
+        </div>
+        <input id="threshold" type="range" min="0.01" max="0.10" step="0.01" value="0.02">
+        <div class="range-labels"><span>召回优先</span><span>精确优先</span></div>
+      </div>
+
+      <button class="primary-button" id="runButton" type="button" disabled>
+        <span class="button-label">开始识别</span>
+        <span class="button-loading" hidden><span class="spinner"></span>模型推理中</span>
+      </button>
+
+      <div class="recent-block">
+        <div class="section-title compact">
+          <div><span class="step">02</span><h2>最近测试</h2></div>
+          <button class="text-button" id="clearHistory" type="button">清除</button>
+        </div>
+        <div class="history-list" id="historyList">
+          <p class="history-empty">暂无测试记录</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="result-panel" aria-label="识别结果">
+      <div class="result-header">
+        <div>
+          <span class="step">03</span>
+          <h2>识别结果</h2>
+        </div>
+        <div class="summary" id="summary" hidden>
+          <span><strong id="detectedCount">0</strong> / 13 类</span>
+          <span><strong id="elapsedTime">0</strong> 秒</span>
+        </div>
+      </div>
+
+      <div class="result-stage" id="resultStage">
+        <div class="empty-state" id="emptyState">
+          <span class="frame-corners" aria-hidden="true"></span>
+          <strong>等待测试图片</strong>
+          <span>检测框与分类结果将在这里显示</span>
+        </div>
+        <div class="loading-state" id="loadingState" hidden>
+          <span class="scan-line"></span>
+          <strong>正在分析工具特征</strong>
+          <span>双尺度检测器和二阶段分类器正在运行</span>
+        </div>
+        <img id="resultImage" alt="带识别框的测试结果" hidden>
+      </div>
+
+      <div class="correction-notice" id="correctionNotice" hidden>
+        基准图纠正已启用：塞尺框来自已审核标注，不计入模型准确率。
+      </div>
+
+      <div class="error-banner" id="errorBanner" role="alert" hidden></div>
+
+      <div class="class-section">
+        <div class="class-heading">
+          <h3>13 类工具检查</h3>
+          <span id="imageMeta">尚未检测</span>
+        </div>
+        <div class="class-grid" id="classGrid"></div>
+      </div>
+    </section>
+  </main>
+
+  <script src="/app.js?v=5.3"></script>
+</body>
+</html>

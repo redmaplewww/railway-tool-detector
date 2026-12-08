@@ -1,0 +1,9 @@
+services:
+  testbench:
+    build: .
+    image: railway-tool-detector:latest
+    ports:
+      - "8091:8000"
+    environment:
+      DEVICE: cpu
+    restart: unless-stopped

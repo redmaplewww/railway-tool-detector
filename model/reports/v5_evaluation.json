@@ -1,0 +1,5640 @@
+{
+  "model_version": "V5-feeler-fallback",
+  "test": {
+    "image_count": 24,
+    "exact_images": 12,
+    "correct_class_presences": 156,
+    "expected_class_presences": 164,
+    "presence_recall": 0.9512195121951219,
+    "fallback_images": 3,
+    "suppressed_feelers": 2,
+    "images": [
+      {
+        "number": 473,
+        "name": "全工具1",
+        "expected": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "predicted": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "missed": [],
+        "extra": [],
+        "exact": true,
+        "elapsed_ms": 4523,
+        "detections": [
+          {
+            "class_id": 0,
+            "name": "adjustable_wrench_12",
+            "confidence": 0.8753,
+            "detector_confidence": 0.5692,
+            "inference_scale": 1280,
+            "feeler_fallback": false,
+            "box": [
+              2197.4,
+              1792.7,
+              2301.3,
+              1973.1
+            ]
+          },
+          {
+            "class_id": 1,
+            "name": "adjustable_wrench_18",
+            "confidence": 0.7422,
+            "detector_confidence": 0.2428,
+            "inference_scale": 1280,
+            "feeler_fallback": false,
+            "box": [
+              1934.2,
+              1770.1,
+              2081.5,
+              1989.5
+            ]
+          },
+          {
+            "class_id": 2,
+            "name": "combination_pliers",
+            "confidence": 0.9575,
+            "detector_confidence": 0.6361,
+            "inference_scale": 1920,
+            "feeler_fallback": false,
+            "box": [
+              3907.7,
+              1858.2,
+              4042.3,
+              1989.6
+            ]
+          },
+          {
+            "class_id": 3,
+            "name": "chipping_hammer",
+            "confidence": 0.9264,
+            "detector_confidence": 0.934,
+            "inference_scale": 1920,
+            "feeler_fallback": false,
+            "box": [
+              4326.6,
+              1855.5,
+              4532.6,
+              2056.2
+            ]
+          },
+          {
+            "class_id": 4,
+            "name": "feeler_gauge",
+            "confidence": 0.9266,
+            "detector_confidence": 0.0668,
+            "inference_scale": 1920,
+            "feeler_fallback": false,
+            "box": [
+              1738.6,
+              2067.1,
+              1839.5,
+              2154.9
+            ]
+          },
+          {
+            "class_id": 5,
+            "name": "cable_grip",
+            "confidence": 0.9614,
+            "detector_confidence": 0.915,
+            "inference_scale": 1920,
+            "feeler_fallback": false,
+            "box": [
+              787.9,
+              1492.3,
+              1664.3,
+              1825.7
+            ]
+          },
+          {
+            "class_id": 6,
+            "name": "angle_grinder",
+            "confidence": 0.9199,
+            "detector_confidence": 0.9821,
+            "inference_scale": 1920,
+            "feeler_fallback": false,
+            "box": [
+              3394.2,
+              1755.0,
+              3592.0,
+              2011.0
+            ]
+          },
+          {
+            "class_id": 7,
+            "name": "die_grinder",
+            "confidence": 0.9606,
+            "detector_confidence": 0.9922,
+            "inference_scale": 1280,
+            "feeler_fallback": false,
+            "box": [
+              1572.5,
+              1719.3,
+              1795.7,
+              2066.1
+            ]
+          },
+          {
+            "class_id": 8,
+            "name": "blower",
+            "confidence": 0.9647,
+            "detector_confidence": 0.6064,
+            "inference_scale": 1920,
+            "feeler_fallback": false,
+            "box": [
+              3073.3,
+              1654.5,
+              3311.1,
+              2039.1
+            ]
+          },
+          {
+            "class_id": 9,
+            "name": "torque_wrench",
+            "confidence": 0.965,
+            "detector_confidence": 0.2925,
+            "inference_scale": 1280,
+            "feeler_fallback": false,
+            "box": [
+              2407.7,
+              1639.6,
+              2601.9,
+              2063.7
+            ]
+          },
+          {
+            "class_id": 10,
+            "name": "long_pick_hammer",
+            "confidence": 0.9657,
+            "detector_confidence": 0.9257,
+            "inference_scale": 1280,
+            "feeler_fallback": false,
+            "box": [
+              3597.4,
+              1599.7,
+              3833.5,
+              2076.5
+            ]
+          },
+          {
+            "class_id": 11,
+            "name": "impact_wrench",
+            "confidence": 0.9492,
+            "detector_confidence": 0.7778,
+            "inference_scale": 1280,
+            "feeler_fallback": false,
+            "box": [
+              2632.0,
+              1757.6,
+              2907.9,
+              1971.8
+            ]
+          },
+          {
+            "class_id": 12,
+            "name": "track_gauge",
+            "confidence": 0.9572,
+            "detector_confidence": 0.9206,
+            "inference_scale": 1280,
+            "feeler_fallback": false,
+            "box": [
+              4397.6,
+              1483.0,
+              5194.8,
+              2513.6
+            ]
+          }
+        ],
+        "suppressed_feelers": [],
+        "feeler_fallback": {
+          "triggered": false,
+          "reason": "base_feeler_present"
+        }
+      },
+      {
+        "number": 479,
+        "name": "全工具2",
+        "expected": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "predicted": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "missed": [],
+        "extra": [],
+        "exact": true,
+        "elapsed_ms": 4499,
+        "detections": [
+          {
+            "class_id": 0,
+            "name": "adjustable_wrench_12",
+            "confidence": 0.8587,
+            "detector_confidence": 0.0665,
+            "inference_scale": 1280,
+            "feeler_fallback": false,
+            "box": [
+              2213.3,
+              1777.0,
+              2311.2,
+              1934.3
+            ]
+          },
+          {
+            "class_id": 1,
+            "name": "adjustable_wrench_18",
+            "confidence": 0.7355,
+            "detector_confidence": 0.1175,
+            "inference_scale": 1280,
+            "feeler_fallback": false,
+            "box": [
+              1965.4,
+              1757.3,
+              2088.6,
+              1951.6
+            ]
+          },
+          {
+            "class_id": 2,
+            "name": "combination_pliers",
+            "confidence": 0.9582,
+            "detector_confidence": 0.0754,
+            "inference_scale": 1920,
+            "feeler_fallback": false,
+            "box": [
+              3791.7,
+              1788.0,
+              3932.0,
+              1899.5
+            ]
+          },
+          {
+            "class_id": 3,
+            "name": "chipping_hammer",
+            "confidence": 0.9292,
+            "detector_confidence": 0.4181,
+            "inference_scale": 1920,
+            "feeler_fallback": false,
+            "box": [
+              3883.6,
+              1757.8,
+              4028.6,
+              1929.0
+            ]
+          },
+          {
+            "class_id": 4,
+            "name": "feeler_gauge",
+            "confidence": 0.9662,
+            "detector_confidence": 0.1217,
+            "inference_scale": 1280,
+            "feeler_fallback": false,
+            "box": [
+              4501.3,
+              1800.1,
+              4621.0,
+              1886.4
+            ]
+          },
+          {
+            "class_id": 5,
+            "name": "cable_grip",
+            "confidence": 0.9568,
+            "detector_confidence": 0.9492,
+            "inference_scale": 1920,
+            "feeler_fallback": false,
+            "box": [
+              781.4,
+              1503.9,
+              1647.3,
+              1826.3
+            ]
+          },
+          {
+            "class_id": 6,
+            "name": "angle_grinder",
+            "confidence": 0.9338,
+            "detector_confidence": 0.8511,
+            "inference_scale": 1920,
+            "feeler_fallback": false,
+            "box": [
+              3560.2,
+              1711.9,
+              3791.1,
+              1939.2
+            ]
+          },
+          {
+            "class_id": 7,
+            "name": "die_grinder",
+            "confidence": 0.934,
+            "detector_confidence": 0.9243,
+            "inference_scale": 1280,
+            "feeler_fallback": false,
+            "box": [
+              2755.7,
+              1666.9,
+              2896.2,
+              1971.5
+            ]
+          },
+          {
+            "class_id": 8,
+            "name": "blower",
+            "confidence": 0.9701,
+            "detector_confidence": 0.9942,
+            "inference_scale": 1920,
+            "feeler_fallback": false,
+            "box": [
+              4123.5,
+              1683.8,
+              4367.6,
+              1907.8
+            ]
+          },
+          {
+            "class_id": 9,
+            "name": "torque_wrench",
+            "confidence": 0.969,
+            "detector_confidence": 0.3131,
+            "inference_scale": 1280,
+            "feeler_fallback": false,
+            "box": [
+              1736.3,
+              1604.2,
+              1890.6,
+              1981.6
+            ]
+          },
+          {
+            "class_id": 10,
+            "name": "long_pick_hammer",
+            "confidence": 0.9683,
+            "detector_confidence": 0.6377,
+            "inference_scale": 1280,
+            "feeler_fallback": false,
+            "box": [
+              3259.9,
+              1576.3,
+              3425.7,
+              1992.8
+            ]
+          },
+          {
+            "class_id": 11,
+            "name": "impact_wrench",
+            "confidence": 0.9612,
+            "detector_confidence": 0.9853,
+            "inference_scale": 1920,
+            "feeler_fallback": false,
+            "box": [
+              2961.3,
+              1746.0,
+              3235.7,
+              1939.7
+            ]
+          },
+          {
+            "class_id": 12,
+            "name": "track_gauge",
+            "confidence": 0.9702,
+            "detector_confidence": 0.4666,
+            "inference_scale": 1280,
+            "feeler_fallback": false,
+            "box": [
+              2358.2,
+              1403.8,
+              2582.4,
+              2197.4
+            ]
+          }
+        ],
+        "suppressed_feelers": [],
+        "feeler_fallback": {
+          "triggered": false,
+          "reason": "base_feeler_present"
+        }
+      },
+      {
+        "number": 488,
+        "name": "全工具3",
+        "expected": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "predicted": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "missed": [],
+        "extra": [],
+        "exact": true,
+        "elapsed_ms": 4242,
+        "detections": [
+          {
+            "class_id": 0,
+            "name": "adjustable_wrench_12",
+            "confidence": 0.8321,
+            "detector_confidence": 0.063,
+            "inference_scale": 1280,
+            "feeler_fallback": false,
+            "box": [
+              1476.7,
+              1708.0,
+              1644.3,
+              2039.1
+            ]
+          },
+          {
+            "class_id": 1,
+            "name": "adjustable_wrench_18",
+            "confidence": 0.4816,
+            "detector_confidence": 0.0871,
+            "inference_scale": 1920,
+            "feeler_fallback": false,
+            "box": [
+              1084.7,
+              1699.1,
+              1344.1,
+              2107.0
+            ]
+          },
+          {
+            "class_id": 2,
+            "name": "combination_pliers",
+            "confidence": 0.9521,
+            "detector_confidence": 0.9851,
+            "inference_scale": 1920,
+            "feeler_fallback": false,
+            "box": [
+              3994.3,
+              1593.0,
+              4212.6,
+              1815.8
+            ]
+          },
+          {
+            "class_id": 3,
+            "name": "chipping_hammer",
+            "confidence": 0.9015,
+            "detector_confidence": 0.8584,
+            "inference_scale": 1280,
+            "feeler_fallback": false,
+            "box": [
+              4134.5,
+              1523.4,
+              4374.4,
+              1862.2
+            ]
+          },
+          {
+            "class_id": 4,
+            "name": "feeler_gauge",
+            "confidence": 0.9386,
+            "detector_confidence": 0.1563,
+            "inference_scale": 1920,
+            "feeler_fallback": false,
+            "box": [
+              5153.7,
+              1542.7,
+              5358.3,
+              1715.6
+            ]
+          },
+          {
+            "class_id": 5,
+            "name": "cable_grip",
+            "confidence": 0.8766,
+            "detector_confidence": 0.4876,
+            "inference_scale": 1280,
+            "feeler_fallback": false,
+            "box": [
+              0.0,
+              1391.8,
+              722.5,
+              1893.8
+            ]
+          },
+          {
+            "class_id": 6,
+            "name": "angle_grinder",
+            "confidence": 0.9384,
+            "detector_confidence": 0.9712,
+            "inference_scale": 1280,
+            "feeler_fallback": false,
+            "box": [
+              3624.5,
+              1491.3,
+              3979.3,
+              1909.3
+            ]
+          },
+          {
+            "class_id": 7,
+            "name": "die_grinder",
+            "confidence": 0.9378,
+            "detector_confidence": 0.9373,
+            "inference_scale": 1280,
+            "feeler_fallback": false,
+            "box": [
+              2297.0,
+              1472.5,
+              2525.2,
+              2082.0
+            ]
+          },
+          {
+            "class_id": 8,
+            "name": "blower",
+            "confidence": 0.9413,
+            "detector_confidence": 0.9702,
+            "inference_scale": 1280,
+            "feeler_fallback": false,
+            "box": [
+              4531.1,
+              1361.2,
+              4953.0,
+              1820.5
+            ]
+          },
+          {
+            "class_id": 9,
+            "name": "torque_wrench",
+            "confidence": 0.967,
+            "detector_confidence": 0.6167,
+            "inference_scale": 1920,
+            "feeler_fallback": false,
+            "box": [
+              711.6,
+              1419.9,
+              1151.0,
+              2176.8
+            ]
+          },
+          {
+            "class_id": 10,
+            "name": "long_pick_hammer",
+            "confidence": 0.9679,
+            "detector_confidence": 0.3914,
+            "inference_scale": 1920,
+            "feeler_fallback": false,
+            "box": [
+              3187.1,
+              1186.9,
+              3428.3,
+              2051.1
+            ]
+          },
+          {
+            "class_id": 11,
+            "name": "impact_wrench",
+            "confidence": 0.9636,
+            "detector_confidence": 0.8741,
+            "inference_scale": 1280,
+            "feeler_fallback": false,
+            "box": [
+              2668.0,
+              1618.0,
+              3086.0,
+              1982.6
+            ]
+          },
+          {
+            "class_id": 12,
+            "name": "track_gauge",
+            "confidence": 0.9728,
+            "detector_confidence": 0.7173,
+            "inference_scale": 1280,
+            "feeler_fallback": false,
+            "box": [
+              1465.9,
+              917.6,
+              2261.3,
+              2719.3
+            ]
+          }
+        ],
+        "suppressed_feelers": [],
+        "feeler_fallback": {
+          "triggered": false,
+          "reason": "base_feeler_present"
+        }
+      },
+      {
+        "number": 468,
+        "name": "全工具-角度1",
+        "expected": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "predicted": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "missed": [
+          6
+        ],
+        "extra": [],
+        "exact": false,
+        "elapsed_ms": 4562,
+        "detections": [
+          {
+            "class_id": 0,
+            "name": "adjustable_wrench_12",
+            "confidence": 0.5095,
+            "detector_confidence": 0.5885,
+            "inference_scale": 1920,
+            "feeler_fallback": false,
+            "box": [
+              1581.4,
+              2947.4,
+              2032.2,
+              3037.0
+            ]
+          },
+          {
+            "class_id": 1,
+            "name": "adjustable_wrench_18",
+            "confidence": 0.7067,
+            "detector_confidence": 0.2447,
+            "inference_scale": 1280,
+            "feeler_fallback": false,
+            "box": [
+              1512.2,
+              3074.8,
+              2109.0,
+              3192.6
+            ]
+          },
+          {
+            "class_id": 2,
+            "name": "combination_pliers",
+            "confidence": 0.933,
+            "detector_confidence": 0.1475,
+            "inference_scale": 1280,
+            "feeler_fallback": false,
+            "box": [
+              1686.1,
+              2299.3,
+              1862.7,
+              2341.3
+            ]
+          },
+          {
+            "class_id": 3,
+            "name": "chipping_hammer",
+            "confidence": 0.9094,
+            "detector_confidence": 0.4176,
+            "inference_scale": 1920,
+            "feeler_fallback": false,
+            "box": [
+              1638.1,
+              2168.0,
+              1931.1,
+              2232.3
+            ]
+          },
+          {
+            "class_id": 4,
+            "name": "feeler_gauge",
+            "confidence": 0.903,
+            "detector_confidence": 0.2766,
+            "inference_scale": 1920,
+            "feeler_fallback": false,
+            "box": [
+              1688.3,
+              2256.3,
+              1859.5,
+              2283.1
+            ]
+          },
+          {
+            "class_id": 5,
+            "name": "cable_grip",
+            "confidence": 0.8284,
+            "detector_confidence": 0.9471,
+            "inference_scale": 1280,
+            "feeler_fallback": false,
+            "box": [
+              1180.5,
+              3243.5,
+              1722.1,
+              4354.4
+            ]
+          },
+          {
+            "class_id": 7,
+            "name": "die_grinder",
+            "confidence": 0.9225,
+            "detector_confidence": 0.731,
+            "inference_scale": 1280,
+            "feeler_fallback": false,
+            "box": [
+              1416.3,
+              3189.5,
+              2320.2,
+              3419.7
+            ]
+          },
+          {
+            "class_id": 8,
+            "name": "blower",
+            "confidence": 0.9566,
+            "detector_confidence": 0.9628,
+            "inference_scale": 1280,
+            "feeler_fallback": false,
+            "box": [
+              1471.6,
+              2364.9,
+              2083.1,
+              2632.4
+            ]
+          },
+          {
+            "class_id": 9,
+            "name": "torque_wrench",
+            "confidence": 0.9343,
+            "detector_confidence": 0.0983,
+            "inference_scale": 1920,
+            "feeler_fallback": false,
+            "box": [
+              1225.3,
+              2760.0,
+              2210.6,
+              2909.7
+            ]
+          },
+          {
+            "class_id": 10,
+            "name": "long_pick_hammer",
+            "confidence": 0.938,
+            "detector_confidence": 0.1112,
+            "inference_scale": 1280,
+            "feeler_fallback": false,
+            "box": [
+              1078.8,
+              2301.9,
+              1999.6,
+              2434.2
+            ]
+          },
+          {
+            "class_id": 11,
+            "name": "impact_wrench",
+            "confidence": 0.9706,
+            "detector_confidence": 0.725,
+            "inference_scale": 1920,
+            "feeler_fallback": false,
+            "box": [
+              1610.7,
+              2618.3,
+              1990.6,
+              2817.4
+            ]
+          },
+          {
+            "class_id": 12,
+            "name": "track_gauge",
+            "confidence": 0.9216,
+            "detector_confidence": 0.7103,
+            "inference_scale": 1920,
+            "feeler_fallback": false,
+            "box": [
+              1022.6,
+              1939.6,
+              2542.7,
+              2197.6
+            ]
+          }
+        ],
+        "suppressed_feelers": [],
+        "feeler_fallback": {
+          "triggered": false,
+          "reason": "base_feeler_present"
+        }
+      },
+      {
+        "number": 475,
+        "name": "全工具-角度2",
+        "expected": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "predicted": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "missed": [],
+        "extra": [],
+        "exact": true,
+        "elapsed_ms": 11499,
+        "detections": [
+          {
+            "class_id": 0,
+            "name": "adjustable_wrench_12",
+            "confidence": 0.8869,
+            "detector_confidence": 0.0561,
+            "inference_scale": 1280,
+            "feeler_fallback": false,
+            "box": [
+              1795.8,
+              1873.8,
+              1902.2,
+              2063.7
+            ]
+          },
+          {
+            "class_id": 1,
+            "name": "adjustable_wrench_18",
+            "confidence": 0.7126,
+            "detector_confidence": 0.3544,
+            "inference_scale": 1280,
+            "feeler_fallback": false,
+            "box": [
+              1528.1,
+              1857.1,
+              1676.3,
+              2092.1
+            ]
+          },
+          {
+            "class_id": 2,
+            "name": "combination_pliers",
+            "confidence": 0.9584,
+            "detector_confidence": 0.3246,
+            "inference_scale": 1920,
+            "feeler_fallback": false,
+            "box": [
+              3510.9,
+              1890.5,
+              3638.0,
+              2020.0
+            ]
+          },
+          {
+            "class_id": 3,
+            "name": "chipping_hammer",
+            "confidence": 0.9215,
+            "detector_confidence": 0.9913,
+            "inference_scale": 1920,
+            "feeler_fallback": false,
+            "box": [
+              3917.3,
+              1873.6,
+              4114.0,
+              2069.6
+            ]
+          },
+          {
+            "class_id": 4,
+            "name": "feeler_gauge",
+            "confidence": 0.1077,
+            "detector_confidence": 0.0063,
+            "inference_scale": "feeler_fallback_640+1280",
+            "feeler_fallback": true,
+            "box": [
+              2378.8,
+              2038.0,
+              2414.9,
+              2112.3
+            ]
+          },
+          {
+            "class_id": 5,
+            "name": "cable_grip",
+            "confidence": 0.964,
+            "detector_confidence": 0.9928,
+            "inference_scale": 1920,
+            "feeler_fallback": false,
+            "box": [
+              326.6,
+              1602.8,
+              1244.0,
+              1944.5
+            ]
+          },
+          {
+            "class_id": 6,
+            "name": "angle_grinder",
+            "confidence": 0.918,
+            "detector_confidence": 0.9435,
+            "inference_scale": 1920,
+            "feeler_fallback": false,
+            "box": [
+              3000.0,
+              1801.2,
+              3199.0,
+              2057.1
+            ]
+          },
+          {
+            "class_id": 7,
+            "name": "die_grinder",
+            "confidence": 0.9385,
+            "detector_confidence": 0.9783,
+            "inference_scale": 1920,
+            "feeler_fallback": false,
+            "box": [
+              2026.9,
+              1785.5,
+              2215.4,
+              2128.1
+            ]
+          },
+          {
+            "class_id": 8,
+            "name": "blower",
+            "confidence": 0.9612,
+            "detector_confidence": 0.9333,
+            "inference_scale": 1920,
+            "feeler_fallback": false,
+            "box": [
+              4307.2,
+              1742.1,
+              4720.0,
+              1996.5
+            ]
+          },
+          {
+            "class_id": 9,
+            "name": "torque_wrench",
+            "confidence": 0.9676,
+            "detector_confidence": 0.4881,
+            "inference_scale": 1280,
+            "feeler_fallback": false,
+            "box": [
+              1274.9,
+              1688.8,
+              1512.9,
+              2121.2
+            ]
+          },
+          {
+            "class_id": 10,
+            "name": "long_pick_hammer",
+            "confidence": 0.9615,
+            "detector_confidence": 0.8828,
+            "inference_scale": 1920,
+            "feeler_fallback": false,
+            "box": [
+              3198.6,
+              1647.1,
+              3434.8,
+              2112.6
+            ]
+          },
+          {
+            "class_id": 11,
+            "name": "impact_wrench",
+            "confidence": 0.9517,
+            "detector_confidence": 0.9099,
+            "inference_scale": 1920,
+            "feeler_fallback": false,
+            "box": [
+              2236.2,
+              1829.3,
+              2514.2,
+              2044.0
+            ]
+          },
+          {
+            "class_id": 12,
+            "name": "track_gauge",
+            "confidence": 0.9702,
+            "detector_confidence": 0.5758,
+            "inference_scale": 1280,
+            "feeler_fallback": false,
+            "box": [
+              2659.8,
+              1496.7,
+              2843.2,
+              2488.0
+            ]
+          }
+        ],
+        "suppressed_feelers": [],
+        "feeler_fallback": {
+          "triggered": true,
+          "tile_count": 20,
+          "candidate_count": 29,
+          "accepted_count": 1,
+          "candidates": [
+            {
+              "xyxy": [
+                1720.8053894042969,
+                881.4899291992188,
+                1750.6290588378906,
+                928.7114562988281
+              ],
+              "det_conf": 0.055740535259246826,
+              "source": "feeler_slice_640",
+              "gate_conf": 0.9179767966270447,
+              "area_fraction": 0.00032227574288962705,
+              "acceptance": null
+            },
+            {
+              "xyxy": [
+                480.0,
+                803.3650817871094,
+                562.5066604614258,
+                835.9320373535156
+              ],
+              "det_conf": 0.022104721516370773,
+              "source": "feeler_slice_640",
+              "gate_conf": 0.3226725459098816,
+              "area_fraction": 0.0006148832805131034,
+              "acceptance": null
+            },
+            {
+              "xyxy": [
+                1717.5611572265625,
+                870.8427124023438,
+                1891.0015869140625,
+                942.10009765625
+              ],
+              "det_conf": 0.007847349159419537,
+              "source": "feeler_standard_low_threshold",
+              "gate_conf": 0.7167383432388306,
+              "area_fraction": 0.0028281779796529975,
+              "acceptance": null
+            },
+            {
+              "xyxy": [
+                1093.70947265625,
+                937.1718139648438,
+                1110.302734375,
+                971.3446655273438
+              ],
+              "det_conf": 0.006268012803047895,
+              "source": "feeler_standard_low_threshold",
+              "gate_conf": 0.10771576315164566,
+              "area_fraction": 0.00012975959963856487,
+              "acceptance": "weak_tiny"
+            },
+            {
+              "xyxy": [
+                690.3013916015625,
+                909.9932250976562,
+                720.2364501953125,
+                924.4561157226562
+              ],
+              "det_conf": 0.004234007094055414,
+              "source": "feeler_standard_low_threshold",
+              "gate_conf": 0.7769402265548706,
+              "area_fraction": 9.907446321543016e-05,
+              "acceptance": null
+            },
+            {
+              "xyxy": [
+                1801.6875,
+                862.1984252929688,
+                1852.189453125,
+                882.0631713867188
+              ],
+              "det_conf": 0.004020027816295624,
+              "source": "feeler_standard_low_threshold",
+              "gate_conf": 0.5893067121505737,
+              "area_fraction": 0.00022957135967399618,
+              "acceptance": null
+            },
+            {
+              "xyxy": [
+                610.7288818359375,
+                997.18017578125,
+                652.4566040039062,
+                1054.09326171875
+              ],
+              "det_conf": 0.0031289763282984495,
+              "source": "feeler_standard_low_threshold",
+              "gate_conf": 0.20550386607646942,
+              "area_fraction": 0.0005434546714177214,
+              "acceptance": null
+            },
+            {
+              "xyxy": [
+                726.7908325195312,
+                855.4905395507812,
+                768.0076293945312,
+                916.0496826171875
+              ],
+              "det_conf": 0.0027722306549549103,
+              "source": "feeler_standard_low_threshold",
+              "gate_conf": 0.3092360198497772,
+              "area_fraction": 0.0005711898384162939,
+              "acceptance": null
+            },
+            {
+              "xyxy": [
+                629.5940246582031,
+                1371.4036254882812,
+                869.6947631835938,
+                1435.0532836914062
+              ],
+              "det_conf": 0.002753686159849167,
+              "source": "feeler_slice_640",
+              "gate_conf": 0.03018184006214142,
+              "area_fraction": 0.003497164694424383,
+              "acceptance": null
+            },
+            {
+              "xyxy": [
+                2258.2654418945312,
+                155.54051208496094,
+                2316.869384765625,
+                222.49472045898438
+              ],
+              "det_conf": 0.0020960774272680283,
+              "source": "feeler_slice_640",
+              "gate_conf": 0.24162402749061584,
+              "area_fraction": 0.0008979067357138291,
+              "acceptance": null
+            },
+            {
+              "xyxy": [
+                585.7551345825195,
+                527.5173873901367,
+                848.9533081054688,
+                702.4457702636719
+              ],
+              "det_conf": 0.00206048134714365,
+              "source": "feeler_slice_640",
+              "gate_conf": 0.01639654114842415,
+              "area_fraction": 0.010535852113914581,
+              "acceptance": null
+            },
+            {
+              "xyxy": [
+                2218.8265380859375,
+                212.31875610351562,
+                2297.9409790039062,
+                242.28919982910156
+              ],
+              "det_conf": 0.0018737001810222864,
+              "source": "feeler_slice_640",
+              "gate_conf": 0.900546133518219,
+              "area_fraction": 0.000542594578256164,
+              "acceptance": null
+            },
+            {
+              "xyxy": [
+                851.1360168457031,
+                0.0,
+                1120.0,
+                449.2255859375
+              ],
+              "det_conf": 0.0017781698843464255,
+              "source": "feeler_slice_640",
+              "gate_conf": 0.03874807432293892,
+              "area_fraction": 0.027639082722333393,
+              "acceptance": null
+            },
+            {
+              "xyxy": [
+                1651.0523071289062,
+                1152.1026458740234,
+                1809.8782348632812,
+                1396.7174987792969
+              ],
+              "det_conf": 0.0016829377273097634,
+              "source": "feeler_slice_640",
+              "gate_conf": 0.0036685995291918516,
+              "area_fraction": 0.008890593180261362,
+              "acceptance": null
+            },
+            {
+              "xyxy": [
+                656.9962158203125,
+                990.9085693359375,
+                706.6383056640625,
+                1030.83984375
+              ],
+              "det_conf": 0.0015302663668990135,
+              "source": "feeler_standard_low_threshold",
+              "gate_conf": 0.6372108459472656,
+              "area_fraction": 0.00045361743739892867,
+              "acceptance": null
+            },
+            {
+              "xyxy": [
+                962.2882537841797,
+                480.0,
+                1270.2369079589844,
+                681.8789978027344
+              ],
+              "det_conf": 0.0014459476806223392,
+              "source": "feeler_slice_640",
+              "gate_conf": 0.07240404933691025,
+              "area_fraction": 0.014226431074141038,
+              "acceptance": null
+            },
+            {
+              "xyxy": [
+                1096.9327850341797,
+                1592.08984375,
+                1276.5871887207031,
+                1651.881103515625
+              ],
+              "det_conf": 0.0013709610793739557,
+              "source": "feeler_slice_640",
+              "gate_conf": 0.013552590273320675,
+              "area_fraction": 0.0024581143633886616,
+              "acceptance": null
+            },
+            {
+              "xyxy": [
+                480.0,
+                751.679931640625,
+                567.4877777099609,
+                864.4056091308594
+              ],
+              "det_conf": 0.0013637252850458026,
+              "source": "feeler_slice_640",
+              "gate_conf": 0.07343672960996628,
+              "area_fraction": 0.0022568191212814816,
+              "acceptance": null
+            },
+            {
+              "xyxy": [
+                562.6248168945312,
+                193.1475067138672,
+                639.9879150390625,
+                251.72579956054688
+              ],
+              "det_conf": 0.0013403409393504262,
+              "source": "feeler_slice_640",
+              "gate_conf": 0.04465552791953087,
+              "area_fraction": 0.0010370437487726945,
+              "acceptance": null
+            },
+            {
+              "xyxy": [
+                901.6652526855469,
+                80.88188934326172,
+                1113.6314086914062,
+                271.20867919921875
+              ],
+              "det_conf": 0.0012983579654246569,
+              "source": "feeler_slice_640",
+              "gate_conf": 0.3032529652118683,
+              "area_fraction": 0.009231939722169331,
+              "acceptance": null
+            }
+          ],
+          "selected": {
+            "xyxy": [
+              1093.70947265625,
+              937.1718139648438,
+              1110.302734375,
+              971.3446655273438
+            ],
+            "det_conf": 0.006268012803047895,
+            "source": "feeler_standard_low_threshold",
+            "gate_conf": 0.10771576315164566,
+            "area_fraction": 0.00012975959963856487,
+            "acceptance": "weak_tiny"
+          }
+        }
+      },
+      {
+        "number": 481,
+        "name": "全工具-角度3",
+        "expected": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "predicted": [
+          1,
+          2,
+          3,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "missed": [
+          0,
+          4
+        ],
+        "extra": [],
+        "exact": false,
+        "elapsed_ms": 9977,
+        "detections": [
+          {
+            "class_id": 1,
+            "name": "adjustable_wrench_18",
+            "confidence": 0.5948,
+            "detector_confidence": 0.2369,
+            "inference_scale": 1920,
+            "feeler_fallback": false,
+            "box": [
+              2146.4,
+              1666.0,
+              2403.9,
+              1823.5
+            ]
+          },
+          {
+            "class_id": 2,
+            "name": "combination_pliers",
+            "confidence": 0.9565,
+            "detector_confidence": 0.0304,
+            "inference_scale": 1920,
+            "feeler_fallback": false,
+            "box": [
+              3927.9,
+              2052.3,
+              4022.7,
+              2181.2
+            ]
+          },
+          {
+            "class_id": 3,
+            "name": "chipping_hammer",
+            "confidence": 0.9656,
+            "detector_confidence": 0.8836,
+            "inference_scale": 1920,
+            "feeler_fallback": false,
+            "box": [
+              4025.3,
+              2041.6,
+              4236.6,
+              2241.9
+            ]
+          },
+          {
+            "class_id": 5,
+            "name": "cable_grip",
+            "confidence": 0.9471,
+            "detector_confidence": 0.7744,
+            "inference_scale": 1280,
+            "feeler_fallback": false,
+            "box": [
+              1524.5,
+              1341.5,
+              2116.9,
+              1637.9
+            ]
+          },
+          {
+            "class_id": 6,
+            "name": "angle_grinder",
+            "confidence": 0.937,
+            "detector_confidence": 0.9853,
+            "inference_scale": 1920,
+            "feeler_fallback": false,
+            "box": [
+              3668.1,
+              1925.9,
+              3877.8,
+              2176.1
+            ]
+          },
+          {
+            "class_id": 7,
+            "name": "die_grinder",
+            "confidence": 0.9535,
+            "detector_confidence": 0.9785,
+            "inference_scale": 1920,
+            "feeler_fallback": false,
+            "box": [
+              2760.7,
+              1719.8,
+              3096.4,
+              2002.2
+            ]
+          },
+          {
+            "class_id": 8,
+            "name": "blower",
+            "confidence": 0.967,
+            "detector_confidence": 0.9927,
+            "inference_scale": 1280,
+            "feeler_fallback": false,
+            "box": [
+              4251.0,
+              2035.2,
+              4559.9,
+              2296.2
+            ]
+          },
+          {
+            "class_id": 9,
+            "name": "torque_wrench",
+            "confidence": 0.967,
+            "detector_confidence": 0.7268,
+            "inference_scale": 1280,
+            "feeler_fallback": false,
+            "box": [
+              1956.9,
+              1513.6,
+              2399.8,
+              1802.9
+            ]
+          },
+          {
+            "class_id": 10,
+            "name": "long_pick_hammer",
+            "confidence": 0.9803,
+            "detector_confidence": 0.9406,
+            "inference_scale": 1920,
+            "feeler_fallback": false,
+            "box": [
+              3267.9,
+              1731.4,
+              3831.1,
+              2131.1
+            ]
+          },
+          {
+            "class_id": 11,
+            "name": "impact_wrench",
+            "confidence": 0.9679,
+            "detector_confidence": 0.9694,
+            "inference_scale": 1920,
+            "feeler_fallback": false,
+            "box": [
+              3002.0,
+              1827.0,
+              3297.2,
+              2028.2
+            ]
+          },
+          {
+            "class_id": 12,
+            "name": "track_gauge",
+            "confidence": 0.9798,
+            "detector_confidence": 0.9338,
+            "inference_scale": 1280,
+            "feeler_fallback": false,
+            "box": [
+              2105.7,
+              1412.1,
+              3173.9,
+              2107.8
+            ]
+          }
+        ],
+        "suppressed_feelers": [],
+        "feeler_fallback": {
+          "triggered": true,
+          "tile_count": 20,
+          "candidate_count": 15,
+          "accepted_count": 0,
+          "candidates": [
+            {
+              "xyxy": [
+                986.841552734375,
+                764.8739624023438,
+                1108.933837890625,
+                832.9620971679688
+              ],
+              "det_conf": 0.2606266140937805,
+              "source": "feeler_standard_low_threshold",
+              "gate_conf": 0.509792149066925,
+              "area_fraction": 0.0019023313849136521,
+              "acceptance": null
+            },
+            {
+              "xyxy": [
+                1880.3267822265625,
+                938.6083374023438,
+                1950.3316650390625,
+                971.459228515625
+              ],
+              "det_conf": 0.07711988687515259,
+              "source": "feeler_standard_low_threshold",
+              "gate_conf": 0.6266091465950012,
+              "area_fraction": 0.0005262619871007825,
+              "acceptance": null
+            },
+            {
+              "xyxy": [
+                1080.6729736328125,
+                787.5067749023438,
+                1182.7825927734375,
+                848.322021484375
+              ],
+              "det_conf": 0.04050261154770851,
+              "source": "feeler_standard_low_threshold",
+              "gate_conf": 0.9009062051773071,
+              "area_fraction": 0.0014210378374053547,
+              "acceptance": null
+            },
+            {
+              "xyxy": [
+                862.6219482421875,
+                849.9341430664062,
+                964.6634521484375,
+                878.281982421875
+              ],
+              "det_conf": 0.022059457376599312,
+              "source": "feeler_standard_low_threshold",
+              "gate_conf": 0.46569323539733887,
+              "area_fraction": 0.0006619471661551726,
+              "acceptance": null
+            },
+            {
+              "xyxy": [
+                1014.9024047851562,
+                766.6538696289062,
+                1104.7276611328125,
+                808.184814453125
+              ],
+              "det_conf": 0.021770430728793144,
+              "source": "feeler_standard_low_threshold",
+              "gate_conf": 0.6731117963790894,
+              "area_fraction": 0.0008536833088925693,
+              "acceptance": null
+            },
+            {
+              "xyxy": [
+                900.1422119140625,
+                696.3450317382812,
+                1103.389892578125,
+                830.8146362304688
+              ],
+              "det_conf": 0.009280486963689327,
+              "source": "feeler_standard_low_threshold",
+              "gate_conf": 0.1624470353126526,
+              "area_fraction": 0.006254264433410889,
+              "acceptance": null
+            },
+            {
+              "xyxy": [
+                892.27392578125,
+                676.9691772460938,
+                972.1632080078125,
+                724.6860961914062
+              ],
+              "det_conf": 0.002105849562212825,
+              "source": "feeler_standard_low_threshold",
+              "gate_conf": 0.14490196108818054,
+              "area_fraction": 0.0008723432933793016,
+              "acceptance": null
+            },
+            {
+              "xyxy": [
+                1084.923583984375,
+                810.0045166015625,
+                1141.188720703125,
+                845.1416015625
+              ],
+              "det_conf": 0.001636255532503128,
+              "source": "feeler_standard_low_threshold",
+              "gate_conf": 0.980158269405365,
+              "area_fraction": 0.0004524094009101958,
+              "acceptance": null
+            },
+            {
+              "xyxy": [
+                919.5563354492188,
+                935.8042907714844,
+                931.9971008300781,
+                940.6239929199219
+              ],
+              "det_conf": 0.0013905975501984358,
+              "source": "feeler_slice_640",
+              "gate_conf": 0.9491493105888367,
+              "area_fraction": 1.3721254309995332e-05,
+              "acceptance": null
+            },
+            {
+              "xyxy": [
+                960.0,
+                1662.689453125,
+                1248.7790222167969,
+                1706.7360229492188
+              ],
+              "det_conf": 0.0013383043697103858,
+              "source": "feeler_slice_640",
+              "gate_conf": 0.021832099184393883,
+              "area_fraction": 0.00291074558935673,
+              "acceptance": null
+            },
+            {
+              "xyxy": [
+                864.2479858398438,
+                857.8286743164062,
+                917.1558227539062,
+                875.3099365234375
+              ],
+              "det_conf": 0.0011963066644966602,
+              "source": "feeler_standard_low_threshold",
+              "gate_conf": 0.570358157157898,
+              "area_fraction": 0.0002116505038768613,
+              "acceptance": null
+            },
+            {
+              "xyxy": [
+                1056.9510498046875,
+                768.9474487304688,
+                1106.0213623046875,
+                778.1805419921875
+              ],
+              "det_conf": 0.0011520622065290809,
+              "source": "feeler_standard_low_threshold",
+              "gate_conf": 0.35685843229293823,
+              "area_fraction": 0.00010367942014823689,
+              "acceptance": null
+            },
+            {
+              "xyxy": [
+                1085.353759765625,
+                741.9462890625,
+                1119.9293823242188,
+                858.8761901855469
+              ],
+              "det_conf": 0.0010872988495975733,
+              "source": "feeler_slice_640",
+              "gate_conf": 0.7855895757675171,
+              "area_fraction": 0.0009251711992540267,
+              "acceptance": null
+            },
+            {
+              "xyxy": [
+                2249.474822998047,
+                985.8549194335938,
+                2258.2098388671875,
+                988.2969665527344
+              ],
+              "det_conf": 0.0010655212681740522,
+              "source": "feeler_slice_640",
+              "gate_conf": 0.13780122995376587,
+              "area_fraction": 4.881398364016391e-06,
+              "acceptance": null
+            },
+            {
+              "xyxy": [
+                1457.111343383789,
+                23.963836669921875,
+                1705.98486328125,
+                257.7875671386719
+              ],
+              "det_conf": 0.0010350769152864814,
+              "source": "feeler_slice_640",
+              "gate_conf": 0.15245413780212402,
+              "area_fraction": 0.013316613310383942,
+              "acceptance": null
+            }
+          ],
+          "reason": "no_candidate_passed_suppression"
+        }
+      },
+      {
+        "number": 493,
+        "name": "全工具-角度4",
+        "expected": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "predicted": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "missed": [
+          12
+        ],
+        "extra": [],
+        "exact": false,
+        "elapsed_ms": 4027,
+        "detections": [
+          {
+            "class_id": 0,
+            "name": "adjustable_wrench_12",
+            "confidence": 0.9024,
+            "detector_confidence": 0.9655,
+            "inference_scale": 1920,
+            "feeler_fallback": false,
+            "box": [
+              2658.0,
+              2060.7,
+              2843.4,
+              2238.0
+            ]
+          },
+          {
+            "class_id": 1,
+            "name": "adjustable_wrench_18",
+            "confidence": 0.5371,
+            "detector_confidence": 0.6234,
+            "inference_scale": 1920,
+            "feeler_fallback": false,
+            "box": [
+              2421.8,
+              2069.8,
+              2621.0,
+              2298.6
+            ]
+          },
+          {
+            "class_id": 2,
+            "name": "combination_pliers",
+            "confidence": 0.9357,
+            "detector_confidence": 0.0457,
+            "inference_scale": 1920,
+            "feeler_fallback": false,
+            "box": [
+              4144.6,
+              1868.3,
+              4345.6,
+              1961.7
+            ]
+          },
+          {
+            "class_id": 3,
+            "name": "chipping_hammer",
+            "confidence": 0.9254,
+            "detector_confidence": 0.6375,
+            "inference_scale": 1280,
+            "feeler_fallback": false,
+            "box": [
+              4211.4,
+              1812.6,
+              4450.1,
+              1978.8
+            ]
+          },
+          {
+            "class_id": 4,
+            "name": "feeler_gauge",
+            "confidence": 0.9526,
+            "detector_confidence": 0.444,
+            "inference_scale": 1280,
+            "feeler_fallback": false,
+            "box": [
+              4759.0,
+              1792.3,
+              4909.6,
+              1861.8
+            ]
+          },
+          {
+            "class_id": 5,
+            "name": "cable_grip",
+            "confidence": 0.9615,
+            "detector_confidence": 0.9971,
+            "inference_scale": 1280,
+            "feeler_fallback": false,
+            "box": [
+              1036.1,
+              1894.3,
+              2044.1,
+              2325.2
+            ]
+          },
+          {
+            "class_id": 6,
+            "name": "angle_grinder",
+            "confidence": 0.939,
+            "detector_confidence": 0.9784,
+            "inference_scale": 1920,
+            "feeler_fallback": false,
+            "box": [
+              3931.3,
+              1805.4,
+              4255.4,
+              2028.7
+            ]
+          },
+          {
+            "class_id": 7,
+            "name": "die_grinder",
+            "confidence": 0.9357,
+            "detector_confidence": 0.9893,
+            "inference_scale": 1280,
+            "feeler_fallback": false,
+            "box": [
+              3162.0,
+              1866.4,
+              3468.1,
+              2191.0
+            ]
+          },
+          {
+            "class_id": 8,
+            "name": "blower",
+            "confidence": 0.9526,
+            "detector_confidence": 0.9296,
+            "inference_scale": 1920,
+            "feeler_fallback": false,
+            "box": [
+              4379.4,
+              1717.8,
+              4757.4,
+              1938.5
+            ]
+          },
+          {
+            "class_id": 9,
+            "name": "torque_wrench",
+            "confidence": 0.9613,
+            "detector_confidence": 0.1173,
+            "inference_scale": 1280,
+            "feeler_fallback": false,
+            "box": [
+              2114.2,
+              1941.9,
+              2376.5,
+              2363.7
+            ]
+          },
+          {
+            "class_id": 10,
+            "name": "long_pick_hammer",
+            "confidence": 0.9505,
+            "detector_confidence": 0.9215,
+            "inference_scale": 1920,
+            "feeler_fallback": false,
+            "box": [
+              3496.3,
+              1698.7,
+              3962.1,
+              2122.6
+            ]
+          },
+          {
+            "class_id": 11,
+            "name": "impact_wrench",
+            "confidence": 0.9717,
+            "detector_confidence": 0.9615,
+            "inference_scale": 1920,
+            "feeler_fallback": false,
+            "box": [
+              3396.1,
+              1928.5,
+              3732.5,
+              2123.6
+            ]
+          }
+        ],
+        "suppressed_feelers": [],
+        "feeler_fallback": {
+          "triggered": false,
+          "reason": "base_feeler_present"
+        }
+      },
+      {
+        "number": 338,
+        "name": "部分工具-近景1",
+        "expected": [
+          7,
+          8,
+          9,
+          10,
+          12
+        ],
+        "predicted": [
+          7,
+          8,
+          9,
+          10,
+          12
+        ],
+        "missed": [],
+        "extra": [],
+        "exact": true,
+        "elapsed_ms": 9290,
+        "detections": [
+          {
+            "class_id": 7,
+            "name": "die_grinder",
+            "confidence": 0.9278,
+            "detector_confidence": 0.9042,
+            "inference_scale": 1920,
+            "feeler_fallback": false,
+            "box": [
+              3392.4,
+              1008.6,
+              3808.7,
+              1700.1
+            ]
+          },
+          {
+            "class_id": 8,
+            "name": "blower",
+            "confidence": 0.9354,
+            "detector_confidence": 0.986,
+            "inference_scale": 1920,
+            "feeler_fallback": false,
+            "box": [
+              3619.9,
+              966.2,
+              4173.4,
+              1534.4
+            ]
+          },
+          {
+            "class_id": 9,
+            "name": "torque_wrench",
+            "confidence": 0.965,
+            "detector_confidence": 0.3612,
+            "inference_scale": 1920,
+            "feeler_fallback": false,
+            "box": [
+              2526.3,
+              863.2,
+              2974.9,
+              1843.7
+            ]
+          },
+          {
+            "class_id": 10,
+            "name": "long_pick_hammer",
+            "confidence": 0.9584,
+            "detector_confidence": 0.7627,
+            "inference_scale": 1920,
+            "feeler_fallback": false,
+            "box": [
+              1944.1,
+              785.5,
+              2412.6,
+              2051.4
+            ]
+          },
+          {
+            "class_id": 12,
+            "name": "track_gauge",
+            "confidence": 0.918,
+            "detector_confidence": 0.3144,
+            "inference_scale": 1920,
+            "feeler_fallback": false,
+            "box": [
+              1935.5,
+              1760.1,
+              5247.1,
+              2445.3
+            ]
+          }
+        ],
+        "suppressed_feelers": [],
+        "feeler_fallback": {
+          "triggered": true,
+          "tile_count": 20,
+          "candidate_count": 15,
+          "accepted_count": 0,
+          "candidates": [
+            {
+              "xyxy": [
+                1427.2861328125,
+                581.3487548828125,
+                1485.317138671875,
+                683.5652465820312
+              ],
+              "det_conf": 0.005939807742834091,
+              "source": "feeler_standard_low_threshold",
+              "gate_conf": 0.9411798715591431,
+              "area_fraction": 0.0013573991809282824,
+              "acceptance": null
+            },
+            {
+              "xyxy": [
+                1920.0,
+                960.0,
+                2252.0147705078125,
+                1038.9370880126953
+              ],
+              "det_conf": 0.004115495830774307,
+              "source": "feeler_slice_640",
+              "gate_conf": 0.7090253829956055,
+              "area_fraction": 0.00599742767855934,
+              "acceptance": null
+            },
+            {
+              "xyxy": [
+                1163.9983825683594,
+                391.053466796875,
+                1337.5857543945312,
+                640.0
+              ],
+              "det_conf": 0.003033171407878399,
+              "source": "feeler_slice_640",
+              "gate_conf": 0.31426501274108887,
+              "area_fraction": 0.009888962366351627,
+              "acceptance": null
+            },
+            {
+              "xyxy": [
+                545.0420532226562,
+                836.3988647460938,
+                2258.371337890625,
+                1168.487060546875
+              ],
+              "det_conf": 0.002801263937726617,
+              "source": "feeler_standard_low_threshold",
+              "gate_conf": 0.12084481865167618,
+              "area_fraction": 0.13020293986114823,
+              "acceptance": null
+            },
+            {
+              "xyxy": [
+                283.7747497558594,
+                770.4409790039062,
+                322.2109069824219,
+                846.0823974609375
+              ],
+              "det_conf": 0.0025414482224732637,
+              "source": "feeler_standard_low_threshold",
+              "gate_conf": 0.27862605452537537,
+              "area_fraction": 0.0006653131985607653,
+              "acceptance": null
+            },
+            {
+              "xyxy": [
+                480.0,
+                0.10676813125610352,
+                674.4696350097656,
+                25.859216690063477
+              ],
+              "det_conf": 0.002477466594427824,
+              "source": "feeler_slice_640",
+              "gate_conf": 0.5265474915504456,
+              "area_fraction": 0.0011460322550158892,
+              "acceptance": null
+            },
+            {
+              "xyxy": [
+                1470.8162841796875,
+                866.532470703125,
+                1666.54638671875,
+                929.9141235351562
+              ],
+              "det_conf": 0.001222518621943891,
+              "source": "feeler_standard_low_threshold",
+              "gate_conf": 0.8223997950553894,
+              "area_fraction": 0.0028388843292116877,
+              "acceptance": null
+            },
+            {
+              "xyxy": [
+                960.0,
+                480.0,
+                1105.9536437988281,
+                898.07177734375
+              ],
+              "det_conf": 0.0011917760130017996,
+              "source": "feeler_slice_640",
+              "gate_conf": 0.07007525861263275,
+              "area_fraction": 0.013963436235165098,
+              "acceptance": null
+            },
+            {
+              "xyxy": [
+                1440.0,
+                960.0,
+                1991.4757080078125,
+                1081.2684631347656
+              ],
+              "det_conf": 0.0011915001086890697,
+              "source": "feeler_slice_640",
+              "gate_conf": 0.41262322664260864,
+              "area_fraction": 0.015303852602854098,
+              "acceptance": null
+            },
+            {
+              "xyxy": [
+                960.0,
+                24.924148559570312,
+                1382.185791015625,
+                255.44296264648438
+              ],
+              "det_conf": 0.0011607535416260362,
+              "source": "feeler_slice_640",
+              "gate_conf": 0.6671205163002014,
+              "area_fraction": 0.02227083513411404,
+              "acceptance": null
+            },
+            {
+              "xyxy": [
+                544.7728881835938,
+                1421.7181396484375,
+                640.0,
+                1707.0
+              ],
+              "det_conf": 0.0010556469205766916,
+              "source": "feeler_slice_640",
+              "gate_conf": 0.0005913632921874523,
+              "area_fraction": 0.006216719668756095,
+              "acceptance": null
+            },
+            {
+              "xyxy": [
+                2208.0982055664062,
+                960.0,
+                2423.801025390625,
+                973.683183670044
+              ],
+              "det_conf": 0.0010291679063811898,
+              "source": "feeler_slice_640",
+              "gate_conf": 0.7215600609779358,
+              "area_fraction": 0.0006754131201031555,
+              "acceptance": null
+            },
+            {
+              "xyxy": [
+                480.0,
+                0.0,
+                814.6567077636719,
+                38.27290344238281
+              ],
+              "det_conf": 0.0010223077842965722,
+              "source": "feeler_slice_640",
+              "gate_conf": 0.5998128056526184,
+              "area_fraction": 0.0029310110625788885,
+              "acceptance": null
+            },
+            {
+              "xyxy": [
+                1659.821533203125,
+                444.7785949707031,
+                1913.43359375,
+                699.310302734375
+              ],
+              "det_conf": 0.0010115697514265776,
+              "source": "feeler_standard_low_threshold",
+              "gate_conf": 0.10259611159563065,
+              "area_fraction": 0.014771966278664105,
+              "acceptance": null
+            },
+            {
+              "xyxy": [
+                1440.364758491516,
+                498.8512878417969,
+                1501.5302467346191,
+                638.935302734375
+              ],
+              "det_conf": 0.0010007398668676615,
+              "source": "feeler_slice_640",
+              "gate_conf": 0.5488390326499939,
+              "area_fraction": 0.0019607469166388987,
+              "acceptance": null
+            }
+          ],
+          "reason": "no_candidate_passed_suppression"
+        }
+      },
+      {
+        "number": 290,
+        "name": "部分工具-近景2",
+        "expected": [
+          0,
+          4,
+          8,
+          10,
+          12
+        ],
+        "predicted": [
+          1,
+          4,
+          8,
+          10,
+          12
+        ],
+        "missed": [
+          0
+        ],
+        "extra": [
+          1
+        ],
+        "exact": false,
+        "elapsed_ms": 2470,
+        "detections": [
+          {
+            "class_id": 1,
+            "name": "adjustable_wrench_18",
+            "confidence": 0.7357,
+            "detector_confidence": 0.8284,
+            "inference_scale": 1920,
+            "feeler_fallback": false,
+            "box": [
+              2796.4,
+              1249.1,
+              3551.9,
+              1655.6
+            ]
+          },
+          {
+            "class_id": 4,
+            "name": "feeler_gauge",
+            "confidence": 0.9588,
+            "detector_confidence": 0.8606,
+            "inference_scale": 1920,
+            "feeler_fallback": false,
+            "box": [
+              3244.6,
+              1594.1,
+              3562.8,
+              1793.9
+            ]
+          },
+          {
+            "class_id": 8,
+            "name": "blower",
+            "confidence": 0.9644,
+            "detector_confidence": 0.972,
+            "inference_scale": 1920,
+            "feeler_fallback": false,
+            "box": [
+              3571.8,
+              1850.5,
+              4832.0,
+              2766.1
+            ]
+          },
+          {
+            "class_id": 10,
+            "name": "long_pick_hammer",
+            "confidence": 0.9797,
+            "detector_confidence": 0.883,
+            "inference_scale": 1280,
+            "feeler_fallback": false,
+            "box": [
+              2123.2,
+              769.5,
+              3817.4,
+              1561.7
+            ]
+          },
+          {
+            "class_id": 12,
+            "name": "track_gauge",
+            "confidence": 0.9677,
+            "detector_confidence": 0.4866,
+            "inference_scale": 1920,
+            "feeler_fallback": false,
+            "box": [
+              3284.0,
+              1000.4,
+              5149.4,
+              2155.6
+            ]
+          }
+        ],
+        "suppressed_feelers": [],
+        "feeler_fallback": {
+          "triggered": false,
+          "reason": "base_feeler_present"
+        }
+      },
+      {
+        "number": 314,
+        "name": "部分工具-近景3",
+        "expected": [
+          4,
+          7,
+          8,
+          10
+        ],
+        "predicted": [
+          4,
+          7,
+          8,
+          9,
+          10
+        ],
+        "missed": [],
+        "extra": [
+          9
+        ],
+        "exact": false,
+        "elapsed_ms": 2145,
+        "detections": [
+          {
+            "class_id": 4,
+            "name": "feeler_gauge",
+            "confidence": 0.9492,
+            "detector_confidence": 0.8757,
+            "inference_scale": 1280,
+            "feeler_fallback": false,
+            "box": [
+              2517.8,
+              1725.2,
+              2834.2,
+              2066.4
+            ]
+          },
+          {
+            "class_id": 7,
+            "name": "die_grinder",
+            "confidence": 0.9454,
+            "detector_confidence": 0.7685,
+            "inference_scale": 1920,
+            "feeler_fallback": false,
+            "box": [
+              1911.9,
+              1044.6,
+              3001.5,
+              1942.7
+            ]
+          },
+          {
+            "class_id": 8,
+            "name": "blower",
+            "confidence": 0.945,
+            "detector_confidence": 0.8866,
+            "inference_scale": 1280,
+            "feeler_fallback": false,
+            "box": [
+              3280.7,
+              1928.5,
+              4387.5,
+              3145.7
+            ]
+          },
+          {
+            "class_id": 9,
+            "name": "torque_wrench",
+            "confidence": 0.9727,
+            "detector_confidence": 0.0248,
+            "inference_scale": 1920,
+            "feeler_fallback": false,
+            "box": [
+              2189.4,
+              1429.2,
+              3897.8,
+              2874.5
+            ]
+          },
+          {
+            "class_id": 10,
+            "name": "long_pick_hammer",
+            "confidence": 0.9631,
+            "detector_confidence": 0.9274,
+            "inference_scale": 1920,
+            "feeler_fallback": false,
+            "box": [
+              1183.7,
+              599.5,
+              2852.4,
+              1921.1
+            ]
+          }
+        ],
+        "suppressed_feelers": [],
+        "feeler_fallback": {
+          "triggered": false,
+          "reason": "base_feeler_present"
+        }
+      },
+      {
+        "number": 168,
+        "name": "部分工具-近景4",
+        "expected": [
+          0,
+          5,
+          9
+        ],
+        "predicted": [
+          0,
+          5,
+          9
+        ],
+        "missed": [],
+        "extra": [],
+        "exact": true,
+        "elapsed_ms": 1730,
+        "detections": [
+          {
+            "class_id": 0,
+            "name": "adjustable_wrench_12",
+            "confidence": 0.8377,
+            "detector_confidence": 0.7165,
+            "inference_scale": 1920,
+            "feeler_fallback": false,
+            "box": [
+              2117.0,
+              1947.4,
+              2440.4,
+              2343.4
+            ]
+          },
+          {
+            "class_id": 5,
+            "name": "cable_grip",
+            "confidence": 0.9446,
+            "detector_confidence": 0.8736,
+            "inference_scale": 1920,
+            "feeler_fallback": false,
+            "box": [
+              2243.2,
+              1471.5,
+              3502.7,
+              2104.5
+            ]
+          },
+          {
+            "class_id": 9,
+            "name": "torque_wrench",
+            "confidence": 0.9603,
+            "detector_confidence": 0.668,
+            "inference_scale": 1280,
+            "feeler_fallback": false,
+            "box": [
+              1554.8,
+              1660.4,
+              2464.6,
+              2609.8
+            ]
+          }
+        ],
+        "suppressed_feelers": [],
+        "feeler_fallback": {
+          "triggered": false,
+          "reason": "insufficient_tool_context"
+        }
+      },
+      {
+        "number": 178,
+        "name": "部分工具-近景5",
+        "expected": [
+          3,
+          5,
+          10
+        ],
+        "predicted": [
+          0,
+          3,
+          5,
+          10
+        ],
+        "missed": [],
+        "extra": [
+          0
+        ],
+        "exact": false,
+        "elapsed_ms": 2805,
+        "detections": [
+          {
+            "class_id": 0,
+            "name": "adjustable_wrench_12",
+            "confidence": 0.7982,
+            "detector_confidence": 0.3772,
+            "inference_scale": 1920,
+            "feeler_fallback": false,
+            "box": [
+              2373.0,
+              1265.5,
+              2608.0,
+              1782.4
+            ]
+          },
+          {
+            "class_id": 3,
+            "name": "chipping_hammer",
+            "confidence": 0.9535,
+            "detector_confidence": 0.2639,
+            "inference_scale": 1280,
+            "feeler_fallback": false,
+            "box": [
+              1551.4,
+              1265.1,
+              1867.2,
+              1799.6
+            ]
+          },
+          {
+            "class_id": 5,
+            "name": "cable_grip",
+            "confidence": 0.9405,
+            "detector_confidence": 0.9923,
+            "inference_scale": 1280,
+            "feeler_fallback": false,
+            "box": [
+              2521.2,
+              950.4,
+              4324.0,
+              1615.0
+            ]
+          },
+          {
+            "class_id": 10,
+            "name": "long_pick_hammer",
+            "confidence": 0.9425,
+            "detector_confidence": 0.8417,
+            "inference_scale": 1920,
+            "feeler_fallback": false,
+            "box": [
+              1821.4,
+              1126.6,
+              2328.6,
+              3016.8
+            ]
+          }
+        ],
+        "suppressed_feelers": [],
+        "feeler_fallback": {
+          "triggered": false,
+          "reason": "insufficient_tool_context"
+        }
+      },
+      {
+        "number": 232,
+        "name": "部分工具-近景6",
+        "expected": [
+          0,
+          8,
+          11
+        ],
+        "predicted": [
+          1,
+          8,
+          11
+        ],
+        "missed": [
+          0
+        ],
+        "extra": [
+          1
+        ],
+        "exact": false,
+        "elapsed_ms": 1892,
+        "detections": [
+          {
+            "class_id": 1,
+            "name": "adjustable_wrench_18",
+            "confidence": 0.8346,
+            "detector_confidence": 0.8377,
+            "inference_scale": 1280,
+            "feeler_fallback": false,
+            "box": [
+              1413.2,
+              873.2,
+              2029.8,
+              1464.9
+            ]
+          },
+          {
+            "class_id": 8,
+            "name": "blower",
+            "confidence": 0.9544,
+            "detector_confidence": 0.9725,
+            "inference_scale": 1920,
+            "feeler_fallback": false,
+            "box": [
+              2678.2,
+              946.9,
+              3542.1,
+              2118.2
+            ]
+          },
+          {
+            "class_id": 11,
+            "name": "impact_wrench",
+            "confidence": 0.9435,
+            "detector_confidence": 0.6745,
+            "inference_scale": 1280,
+            "feeler_fallback": false,
+            "box": [
+              2148.6,
+              1066.3,
+              2816.9,
+              1726.5
+            ]
+          }
+        ],
+        "suppressed_feelers": [
+          {
+            "xyxy": [
+              660.5068969726562,
+              393.25042724609375,
+              737.5565795898438,
+              491.0809326171875
+            ],
+            "det_conf": 0.31027868390083313,
+            "gate_conf": 0.9321185946464539,
+            "area_fraction": 0.003067142492318453,
+            "reason": "low_context_false_positive_gate"
+          }
+        ],
+        "feeler_fallback": {
+          "triggered": false,
+          "reason": "insufficient_tool_context"
+        }
+      },
+      {
+        "number": 144,
+        "name": "部分工具-中景1",
+        "expected": [
+          3,
+          5,
+          9,
+          10
+        ],
+        "predicted": [
+          0,
+          1,
+          3,
+          5,
+          9,
+          10
+        ],
+        "missed": [],
+        "extra": [
+          0,
+          1
+        ],
+        "exact": false,
+        "elapsed_ms": 10406,
+        "detections": [
+          {
+            "class_id": 0,
+            "name": "adjustable_wrench_12",
+            "confidence": 0.9003,
+            "detector_confidence": 0.3932,
+            "inference_scale": 1920,
+            "feeler_fallback": false,
+            "box": [
+              3251.4,
+              2231.3,
+              3451.1,
+              2509.0
+            ]
+          },
+          {
+            "class_id": 1,
+            "name": "adjustable_wrench_18",
+            "confidence": 0.721,
+            "detector_confidence": 0.1126,
+            "inference_scale": 1280,
+            "feeler_fallback": false,
+            "box": [
+              2768.5,
+              2195.4,
+              2988.6,
+              2537.7
+            ]
+          },
+          {
+            "class_id": 3,
+            "name": "chipping_hammer",
+            "confidence": 0.95,
+            "detector_confidence": 0.262,
+            "inference_scale": 1280,
+            "feeler_fallback": false,
+            "box": [
+              750.0,
+              2337.0,
+              1086.0,
+              2667.8
+            ]
+          },
+          {
+            "class_id": 5,
+            "name": "cable_grip",
+            "confidence": 0.9515,
+            "detector_confidence": 0.93,
+            "inference_scale": 1280,
+            "feeler_fallback": false,
+            "box": [
+              3501.7,
+              1884.5,
+              4975.3,
+              2432.5
+            ]
+          },
+          {
+            "class_id": 9,
+            "name": "torque_wrench",
+            "confidence": 0.9737,
+            "detector_confidence": 0.1927,
+            "inference_scale": 1280,
+            "feeler_fallback": false,
+            "box": [
+              2189.8,
+              1954.2,
+              2384.2,
+              2573.9
+            ]
+          },
+          {
+            "class_id": 10,
+            "name": "long_pick_hammer",
+            "confidence": 0.9675,
+            "detector_confidence": 0.6183,
+            "inference_scale": 1920,
+            "feeler_fallback": false,
+            "box": [
+              1472.6,
+              1855.5,
+              1781.6,
+              2620.3
+            ]
+          }
+        ],
+        "suppressed_feelers": [],
+        "feeler_fallback": {
+          "triggered": true,
+          "tile_count": 20,
+          "candidate_count": 9,
+          "accepted_count": 0,
+          "candidates": [
+            {
+              "xyxy": [
+                1920.0,
+                1067.0,
+                2270.0491943359375,
+                1140.436050415039
+              ],
+              "det_conf": 0.01903509721159935,
+              "source": "feeler_slice_640",
+              "gate_conf": 0.04529482126235962,
+              "area_fraction": 0.005882540248562379,
+              "acceptance": null
+            },
+            {
+              "xyxy": [
+                348.99395751953125,
+                1194.1165771484375,
+                472.52471923828125,
+                1226.984619140625
+              ],
+              "det_conf": 0.012742956168949604,
+              "source": "feeler_standard_low_threshold",
+              "gate_conf": 0.6736443042755127,
+              "area_fraction": 0.0009291278246509738,
+              "acceptance": null
+            },
+            {
+              "xyxy": [
+                1485.690185546875,
+                1022.9005126953125,
+                1600.4716796875,
+                1164.07177734375
+              ],
+              "det_conf": 0.003207941772416234,
+              "source": "feeler_standard_low_threshold",
+              "gate_conf": 0.824659526348114,
+              "area_fraction": 0.003708042409487874,
+              "acceptance": null
+            },
+            {
+              "xyxy": [
+                172.85105895996094,
+                523.052490234375,
+                487.0501708984375,
+                636.3164520263672
+              ],
+              "det_conf": 0.0013650930486619473,
+              "source": "feeler_slice_640",
+              "gate_conf": 0.024809880182147026,
+              "area_fraction": 0.008143727164267879,
+              "acceptance": null
+            },
+            {
+              "xyxy": [
+                1203.1167755126953,
+                641.6140289306641,
+                1590.5018310546875,
+                802.0484619140625
+              ],
+              "det_conf": 0.0012383272405713797,
+              "source": "feeler_slice_640",
+              "gate_conf": 0.2642764449119568,
+              "area_fraction": 0.014222205837205676,
+              "acceptance": null
+            },
+            {
+              "xyxy": [
+                1440.423282623291,
+                1067.0857963562012,
+                1587.7383728027344,
+                1114.6401023864746
+              ],
+              "det_conf": 0.0012174873845651746,
+              "source": "feeler_slice_640",
+              "gate_conf": 0.9557155966758728,
+              "area_fraction": 0.0016031110137646864,
+              "acceptance": null
+            },
+            {
+              "xyxy": [
+                1272.6627807617188,
+                1009.02294921875,
+                1383.481201171875,
+                1119.2015991210938
+              ],
+              "det_conf": 0.0011005684500560164,
+              "source": "feeler_slice_640",
+              "gate_conf": 0.3182436227798462,
+              "area_fraction": 0.0027940612059491592,
+              "acceptance": null
+            },
+            {
+              "xyxy": [
+                286.85504150390625,
+                1148.2767333984375,
+                488.6376953125,
+                1210.2747802734375
+              ],
+              "det_conf": 0.0010552266612648964,
+              "source": "feeler_standard_low_threshold",
+              "gate_conf": 0.6268344521522522,
+              "area_fraction": 0.002862782483291935,
+              "acceptance": null
+            },
+            {
+              "xyxy": [
+                1693.7479858398438,
+                1067.0,
+                2071.1427612304688,
+                1128.7444458007812
+              ],
+              "det_conf": 0.0010385592468082905,
+              "source": "feeler_slice_640",
+              "gate_conf": 0.028560249134898186,
+              "area_fraction": 0.005332370216069049,
+              "acceptance": null
+            }
+          ],
+          "reason": "no_candidate_passed_suppression"
+        }
+      },
+      {
+        "number": 184,
+        "name": "部分工具-中景2",
+        "expected": [
+          0,
+          3,
+          5,
+          10
+        ],
+        "predicted": [
+          0,
+          3,
+          5,
+          10
+        ],
+        "missed": [],
+        "extra": [],
+        "exact": true,
+        "elapsed_ms": 2078,
+        "detections": [
+          {
+            "class_id": 0,
+            "name": "adjustable_wrench_12",
+            "confidence": 0.5846,
+            "detector_confidence": 0.9646,
+            "inference_scale": 1280,
+            "feeler_fallback": false,
+            "box": [
+              3261.6,
+              1863.0,
+              3802.6,
+              2030.1
+            ]
+          },
+          {
+            "class_id": 3,
+            "name": "chipping_hammer",
+            "confidence": 0.9513,
+            "detector_confidence": 0.9779,
+            "inference_scale": 1280,
+            "feeler_fallback": false,
+            "box": [
+              3516.2,
+              2197.0,
+              4171.8,
+              2437.5
+            ]
+          },
+          {
+            "class_id": 5,
+            "name": "cable_grip",
+            "confidence": 0.9125,
+            "detector_confidence": 0.9554,
+            "inference_scale": 1920,
+            "feeler_fallback": false,
+            "box": [
+              2850.7,
+              1211.2,
+              3602.5,
+              1872.5
+            ]
+          },
+          {
+            "class_id": 10,
+            "name": "long_pick_hammer",
+            "confidence": 0.9452,
+            "detector_confidence": 0.9849,
+            "inference_scale": 1920,
+            "feeler_fallback": false,
+            "box": [
+              3271.2,
+              1814.7,
+              4862.0,
+              2222.5
+            ]
+          }
+        ],
+        "suppressed_feelers": [],
+        "feeler_fallback": {
+          "triggered": false,
+          "reason": "insufficient_tool_context"
+        }
+      },
+      {
+        "number": 202,
+        "name": "部分工具-中景3",
+        "expected": [
+          2,
+          6,
+          7,
+          12
+        ],
+        "predicted": [
+          2,
+          6,
+          7,
+          12
+        ],
+        "missed": [],
+        "extra": [],
+        "exact": true,
+        "elapsed_ms": 2688,
+        "detections": [
+          {
+            "class_id": 2,
+            "name": "combination_pliers",
+            "confidence": 0.962,
+            "detector_confidence": 0.9446,
+            "inference_scale": 1280,
+            "feeler_fallback": false,
+            "box": [
+              1384.7,
+              2307.3,
+              1862.6,
+              2451.6
+            ]
+          },
+          {
+            "class_id": 6,
+            "name": "angle_grinder",
+            "confidence": 0.9483,
+            "detector_confidence": 0.7345,
+            "inference_scale": 1920,
+            "feeler_fallback": false,
+            "box": [
+              1451.9,
+              1822.7,
+              2153.1,
+              2108.4
+            ]
+          },
+          {
+            "class_id": 7,
+            "name": "die_grinder",
+            "confidence": 0.9716,
+            "detector_confidence": 0.7711,
+            "inference_scale": 1280,
+            "feeler_fallback": false,
+            "box": [
+              1777.0,
+              1744.6,
+              2402.4,
+              1999.3
+            ]
+          },
+          {
+            "class_id": 12,
+            "name": "track_gauge",
+            "confidence": 0.9149,
+            "detector_confidence": 0.945,
+            "inference_scale": 1920,
+            "feeler_fallback": false,
+            "box": [
+              1211.6,
+              1335.8,
+              4381.1,
+              2079.3
+            ]
+          }
+        ],
+        "suppressed_feelers": [],
+        "feeler_fallback": {
+          "triggered": false,
+          "reason": "insufficient_tool_context"
+        }
+      },
+      {
+        "number": 240,
+        "name": "部分工具-中景4",
+        "expected": [
+          0,
+          8,
+          11
+        ],
+        "predicted": [
+          0,
+          8,
+          11
+        ],
+        "missed": [],
+        "extra": [],
+        "exact": true,
+        "elapsed_ms": 2340,
+        "detections": [
+          {
+            "class_id": 0,
+            "name": "adjustable_wrench_12",
+            "confidence": 0.5773,
+            "detector_confidence": 0.9042,
+            "inference_scale": 1280,
+            "feeler_fallback": false,
+            "box": [
+              2043.4,
+              1339.8,
+              2347.3,
+              1596.1
+            ]
+          },
+          {
+            "class_id": 8,
+            "name": "blower",
+            "confidence": 0.9576,
+            "detector_confidence": 0.9803,
+            "inference_scale": 1920,
+            "feeler_fallback": false,
+            "box": [
+              2790.1,
+              1275.3,
+              3216.9,
+              1787.3
+            ]
+          },
+          {
+            "class_id": 11,
+            "name": "impact_wrench",
+            "confidence": 0.9708,
+            "detector_confidence": 0.9931,
+            "inference_scale": 1280,
+            "feeler_fallback": false,
+            "box": [
+              2464.7,
+              1361.1,
+              2826.2,
+              1667.4
+            ]
+          }
+        ],
+        "suppressed_feelers": [
+          {
+            "xyxy": [
+              801.8838500976562,
+              497.8140869140625,
+              837.865478515625,
+              540.2262573242188
+            ],
+            "det_conf": 0.21621689200401306,
+            "gate_conf": 0.980147123336792,
+            "area_fraction": 0.0006209549788809454,
+            "reason": "low_context_false_positive_gate"
+          }
+        ],
+        "feeler_fallback": {
+          "triggered": false,
+          "reason": "insufficient_tool_context"
+        }
+      },
+      {
+        "number": 252,
+        "name": "部分工具-中景5",
+        "expected": [
+          0,
+          4,
+          8,
+          11
+        ],
+        "predicted": [
+          1,
+          4,
+          8,
+          11
+        ],
+        "missed": [
+          0
+        ],
+        "extra": [
+          1
+        ],
+        "exact": false,
+        "elapsed_ms": 2083,
+        "detections": [
+          {
+            "class_id": 1,
+            "name": "adjustable_wrench_18",
+            "confidence": 0.5765,
+            "detector_confidence": 0.9284,
+            "inference_scale": 1920,
+            "feeler_fallback": false,
+            "box": [
+              2457.1,
+              2596.8,
+              3439.6,
+              2839.4
+            ]
+          },
+          {
+            "class_id": 8,
+            "name": "blower",
+            "confidence": 0.9237,
+            "detector_confidence": 0.9327,
+            "inference_scale": 1920,
+            "feeler_fallback": false,
+            "box": [
+              2332.6,
+              1484.0,
+              3346.0,
+              1862.1
+            ]
+          },
+          {
+            "class_id": 11,
+            "name": "impact_wrench",
+            "confidence": 0.9754,
+            "detector_confidence": 0.9742,
+            "inference_scale": 1920,
+            "feeler_fallback": false,
+            "box": [
+              2600.1,
+              1845.6,
+              3235.9,
+              2271.7
+            ]
+          },
+          {
+            "class_id": 4,
+            "name": "feeler_gauge",
+            "confidence": 0.9065,
+            "detector_confidence": 0.5853,
+            "inference_scale": 1280,
+            "feeler_fallback": false,
+            "box": [
+              2739.6,
+              2386.2,
+              3121.9,
+              2467.8
+            ]
+          }
+        ],
+        "suppressed_feelers": [],
+        "feeler_fallback": {
+          "triggered": false,
+          "reason": "base_feeler_present"
+        }
+      },
+      {
+        "number": 276,
+        "name": "部分工具-中景6",
+        "expected": [
+          0,
+          1,
+          4,
+          8,
+          12
+        ],
+        "predicted": [
+          1,
+          4,
+          8,
+          12
+        ],
+        "missed": [
+          0
+        ],
+        "extra": [],
+        "exact": false,
+        "elapsed_ms": 2641,
+        "detections": [
+          {
+            "class_id": 1,
+            "name": "adjustable_wrench_18",
+            "confidence": 0.7593,
+            "detector_confidence": 0.9577,
+            "inference_scale": 1280,
+            "feeler_fallback": false,
+            "box": [
+              2101.7,
+              1439.7,
+              2507.3,
+              1683.3
+            ]
+          },
+          {
+            "class_id": 8,
+            "name": "blower",
+            "confidence": 0.964,
+            "detector_confidence": 0.9952,
+            "inference_scale": 1920,
+            "feeler_fallback": false,
+            "box": [
+              2740.7,
+              1543.7,
+              3323.7,
+              2041.2
+            ]
+          },
+          {
+            "class_id": 12,
+            "name": "track_gauge",
+            "confidence": 0.9702,
+            "detector_confidence": 0.9413,
+            "inference_scale": 1280,
+            "feeler_fallback": false,
+            "box": [
+              1680.3,
+              1192.8,
+              3332.5,
+              2280.4
+            ]
+          },
+          {
+            "class_id": 4,
+            "name": "feeler_gauge",
+            "confidence": 0.9678,
+            "detector_confidence": 0.2722,
+            "inference_scale": 1920,
+            "feeler_fallback": false,
+            "box": [
+              2405.5,
+              1588.6,
+              2558.1,
+              1706.3
+            ]
+          }
+        ],
+        "suppressed_feelers": [],
+        "feeler_fallback": {
+          "triggered": false,
+          "reason": "base_feeler_present"
+        }
+      },
+      {
+        "number": 226,
+        "name": "部分工具-远景1",
+        "expected": [
+          6,
+          7,
+          12
+        ],
+        "predicted": [
+          2,
+          6,
+          7,
+          12
+        ],
+        "missed": [],
+        "extra": [
+          2
+        ],
+        "exact": false,
+        "elapsed_ms": 2593,
+        "detections": [
+          {
+            "class_id": 2,
+            "name": "combination_pliers",
+            "confidence": 0.9561,
+            "detector_confidence": 0.228,
+            "inference_scale": 1920,
+            "feeler_fallback": false,
+            "box": [
+              2658.6,
+              1864.3,
+              2743.6,
+              1972.8
+            ]
+          },
+          {
+            "class_id": 6,
+            "name": "angle_grinder",
+            "confidence": 0.8997,
+            "detector_confidence": 0.6646,
+            "inference_scale": 1920,
+            "feeler_fallback": false,
+            "box": [
+              1861.6,
+              1753.8,
+              1998.2,
+              1978.3
+            ]
+          },
+          {
+            "class_id": 7,
+            "name": "die_grinder",
+            "confidence": 0.9642,
+            "detector_confidence": 0.9238,
+            "inference_scale": 1280,
+            "feeler_fallback": false,
+            "box": [
+              2092.6,
+              1759.0,
+              2232.1,
+              2048.8
+            ]
+          },
+          {
+            "class_id": 12,
+            "name": "track_gauge",
+            "confidence": 0.9628,
+            "detector_confidence": 0.3685,
+            "inference_scale": 1280,
+            "feeler_fallback": false,
+            "box": [
+              2359.1,
+              1561.4,
+              2588.0,
+              2421.3
+            ]
+          }
+        ],
+        "suppressed_feelers": [],
+        "feeler_fallback": {
+          "triggered": false,
+          "reason": "insufficient_tool_context"
+        }
+      },
+      {
+        "number": 250,
+        "name": "部分工具-远景2",
+        "expected": [
+          0,
+          8,
+          11
+        ],
+        "predicted": [
+          0,
+          8,
+          11
+        ],
+        "missed": [],
+        "extra": [],
+        "exact": true,
+        "elapsed_ms": 2215,
+        "detections": [
+          {
+            "class_id": 0,
+            "name": "adjustable_wrench_12",
+            "confidence": 0.7623,
+            "detector_confidence": 0.0476,
+            "inference_scale": 1920,
+            "feeler_fallback": false,
+            "box": [
+              2092.0,
+              1389.4,
+              2226.1,
+              1584.8
+            ]
+          },
+          {
+            "class_id": 8,
+            "name": "blower",
+            "confidence": 0.9506,
+            "detector_confidence": 0.9701,
+            "inference_scale": 1920,
+            "feeler_fallback": false,
+            "box": [
+              2709.8,
+              1255.8,
+              2925.6,
+              1611.1
+            ]
+          },
+          {
+            "class_id": 11,
+            "name": "impact_wrench",
+            "confidence": 0.9554,
+            "detector_confidence": 0.7605,
+            "inference_scale": 1280,
+            "feeler_fallback": false,
+            "box": [
+              2397.9,
+              1345.1,
+              2669.4,
+              1566.1
+            ]
+          }
+        ],
+        "suppressed_feelers": [],
+        "feeler_fallback": {
+          "triggered": false,
+          "reason": "insufficient_tool_context"
+        }
+      },
+      {
+        "number": 420,
+        "name": "部分工具-远景3",
+        "expected": [
+          3,
+          4,
+          5,
+          6,
+          8,
+          10,
+          11,
+          12
+        ],
+        "predicted": [
+          3,
+          4,
+          5,
+          6,
+          8,
+          10,
+          11,
+          12
+        ],
+        "missed": [],
+        "extra": [],
+        "exact": true,
+        "elapsed_ms": 9626,
+        "detections": [
+          {
+            "class_id": 3,
+            "name": "chipping_hammer",
+            "confidence": 0.9668,
+            "detector_confidence": 0.027,
+            "inference_scale": 1920,
+            "feeler_fallback": false,
+            "box": [
+              2316.4,
+              2283.3,
+              2535.4,
+              2692.6
+            ]
+          },
+          {
+            "class_id": 4,
+            "name": "feeler_gauge",
+            "confidence": 0.9912,
+            "detector_confidence": 0.1918,
+            "inference_scale": "feeler_fallback_640+1280",
+            "feeler_fallback": true,
+            "box": [
+              3205.6,
+              1473.4,
+              3290.4,
+              1574.7
+            ]
+          },
+          {
+            "class_id": 5,
+            "name": "cable_grip",
+            "confidence": 0.9547,
+            "detector_confidence": 0.9899,
+            "inference_scale": 1920,
+            "feeler_fallback": false,
+            "box": [
+              630.2,
+              1215.6,
+              1720.6,
+              1636.5
+            ]
+          },
+          {
+            "class_id": 6,
+            "name": "angle_grinder",
+            "confidence": 0.9168,
+            "detector_confidence": 0.9595,
+            "inference_scale": 1920,
+            "feeler_fallback": false,
+            "box": [
+              2168.3,
+              1451.8,
+              2375.7,
+              1718.1
+            ]
+          },
+          {
+            "class_id": 8,
+            "name": "blower",
+            "confidence": 0.9684,
+            "detector_confidence": 0.8996,
+            "inference_scale": 1280,
+            "feeler_fallback": false,
+            "box": [
+              1601.9,
+              1398.8,
+              1903.4,
+              1813.8
+            ]
+          },
+          {
+            "class_id": 10,
+            "name": "long_pick_hammer",
+            "confidence": 0.9739,
+            "detector_confidence": 0.9553,
+            "inference_scale": 1280,
+            "feeler_fallback": false,
+            "box": [
+              1818.5,
+              1353.2,
+              2248.5,
+              1875.5
+            ]
+          },
+          {
+            "class_id": 11,
+            "name": "impact_wrench",
+            "confidence": 0.9684,
+            "detector_confidence": 0.9883,
+            "inference_scale": 1920,
+            "feeler_fallback": false,
+            "box": [
+              3532.5,
+              1327.6,
+              3863.9,
+              1530.4
+            ]
+          },
+          {
+            "class_id": 12,
+            "name": "track_gauge",
+            "confidence": 0.9652,
+            "detector_confidence": 0.3868,
+            "inference_scale": 1920,
+            "feeler_fallback": false,
+            "box": [
+              2459.0,
+              1074.1,
+              3236.7,
+              1988.6
+            ]
+          }
+        ],
+        "suppressed_feelers": [],
+        "feeler_fallback": {
+          "triggered": true,
+          "tile_count": 20,
+          "candidate_count": 17,
+          "accepted_count": 1,
+          "candidates": [
+            {
+              "xyxy": [
+                1473.8562393188477,
+                677.5666198730469,
+                1512.8077697753906,
+                724.1316528320312
+              ],
+              "det_conf": 0.1917910873889923,
+              "source": "feeler_slice_640",
+              "gate_conf": 0.9912340044975281,
+              "area_fraction": 0.00041506006963784397,
+              "acceptance": "strong"
+            },
+            {
+              "xyxy": [
+                387.158935546875,
+                552.76513671875,
+                634.4013061523438,
+                640.0
+              ],
+              "det_conf": 0.0033217156305909157,
+              "source": "feeler_slice_640",
+              "gate_conf": 0.06311294436454773,
+              "area_fraction": 0.0049355947928337845,
+              "acceptance": null
+            },
+            {
+              "xyxy": [
+                2073.508819580078,
+                1320.3764038085938,
+                2281.584197998047,
+                1601.364013671875
+              ],
+              "det_conf": 0.0025715050287544727,
+              "source": "feeler_slice_640",
+              "gate_conf": 0.0038846463430672884,
+              "area_fraction": 0.013379330343132784,
+              "acceptance": null
+            },
+            {
+              "xyxy": [
+                367.5972595214844,
+                790.1851196289062,
+                392.059814453125,
+                807.2236328125
+              ],
+              "det_conf": 0.00247646844945848,
+              "source": "feeler_standard_low_threshold",
+              "gate_conf": 0.9132704138755798,
+              "area_fraction": 9.538059385690015e-05,
+              "acceptance": null
+            },
+            {
+              "xyxy": [
+                294.4155578613281,
+                891.5518188476562,
+                340.5615234375,
+                941.7826843261719
+              ],
+              "det_conf": 0.0017914727795869112,
+              "source": "feeler_slice_640",
+              "gate_conf": 0.7949742674827576,
+              "area_fraction": 0.0005304334608489177,
+              "acceptance": null
+            },
+            {
+              "xyxy": [
+                1896.068359375,
+                1137.618522644043,
+                2030.1176147460938,
+                1282.7925415039062
+              ],
+              "det_conf": 0.0017221326706930995,
+              "source": "feeler_slice_640",
+              "gate_conf": 0.20923937857151031,
+              "area_fraction": 0.004453278121199883,
+              "acceptance": null
+            },
+            {
+              "xyxy": [
+                483.4312057495117,
+                674.7745971679688,
+                694.5936584472656,
+                760.3179321289062
+              ],
+              "det_conf": 0.0016613146290183067,
+              "source": "feeler_slice_640",
+              "gate_conf": 0.019179828464984894,
+              "area_fraction": 0.004133608949888575,
+              "acceptance": null
+            },
+            {
+              "xyxy": [
+                963.93798828125,
+                1182.1596298217773,
+                1303.2862854003906,
+                1282.6912689208984
+              ],
+              "det_conf": 0.0014335020678117871,
+              "source": "feeler_slice_640",
+              "gate_conf": 0.021980198100209236,
+              "area_fraction": 0.007806834114785341,
+              "acceptance": null
+            },
+            {
+              "xyxy": [
+                1445.4564666748047,
+                1133.1503448486328,
+                1702.6719360351562,
+                1193.3116455078125
+              ],
+              "det_conf": 0.0013791004894301295,
+              "source": "feeler_slice_640",
+              "gate_conf": 0.01770944520831108,
+              "area_fraction": 0.003541121390409923,
+              "acceptance": null
+            },
+            {
+              "xyxy": [
+                1831.4061889648438,
+                1067.8000869750977,
+                2063.9290161132812,
+                1133.5652770996094
+              ],
+              "det_conf": 0.0012609533732756972,
+              "source": "feeler_slice_640",
+              "gate_conf": 0.05271778255701065,
+              "area_fraction": 0.0034993564952461296,
+              "acceptance": null
+            },
+            {
+              "xyxy": [
+                1232.2349243164062,
+                1161.837028503418,
+                1486.4795532226562,
+                1229.3577423095703
+              ],
+              "det_conf": 0.001231122063472867,
+              "source": "feeler_slice_640",
+              "gate_conf": 0.023108061403036118,
+              "area_fraction": 0.003928396589669906,
+              "acceptance": null
+            },
+            {
+              "xyxy": [
+                1992.5594177246094,
+                1260.0294494628906,
+                2230.607635498047,
+                1560.9647216796875
+              ],
+              "det_conf": 0.0011914762435480952,
+              "source": "feeler_slice_640",
+              "gate_conf": 0.020808804780244827,
+              "area_fraction": 0.016393230360366495,
+              "acceptance": null
+            },
+            {
+              "xyxy": [
+                130.39602661132812,
+                971.9894924163818,
+                142.00619506835938,
+                976.8762588500977
+              ],
+              "det_conf": 0.001142348861321807,
+              "source": "feeler_slice_640",
+              "gate_conf": 0.3388892114162445,
+              "area_fraction": 1.2983345577403364e-05,
+              "acceptance": null
+            },
+            {
+              "xyxy": [
+                1172.5648956298828,
+                1110.0416870117188,
+                1571.8614501953125,
+                1250.54345703125
+              ],
+              "det_conf": 0.0011391128646209836,
+              "source": "feeler_slice_640",
+              "gate_conf": 0.054333485662937164,
+              "area_fraction": 0.01283819215892813,
+              "acceptance": null
+            },
+            {
+              "xyxy": [
+                967.7608642578125,
+                1183.2891387939453,
+                1177.2237701416016,
+                1361.593505859375
+              ],
+              "det_conf": 0.0011366847902536392,
+              "source": "feeler_slice_640",
+              "gate_conf": 0.03235173597931862,
+              "area_fraction": 0.008546644070668267,
+              "acceptance": null
+            },
+            {
+              "xyxy": [
+                522.4051513671875,
+                0.0,
+                640.0,
+                298.29302978515625
+              ],
+              "det_conf": 0.0010876599699258804,
+              "source": "feeler_slice_640",
+              "gate_conf": 0.008091437630355358,
+              "area_fraction": 0.008027086007480339,
+              "acceptance": null
+            },
+            {
+              "xyxy": [
+                1452.1448822021484,
+                1082.8842697143555,
+                1839.707763671875,
+                1199.2366180419922
+              ],
+              "det_conf": 0.0010335417464375496,
+              "source": "feeler_slice_640",
+              "gate_conf": 0.030740156769752502,
+              "area_fraction": 0.0103191480355769,
+              "acceptance": null
+            }
+          ],
+          "selected": {
+            "xyxy": [
+              1473.8562393188477,
+              677.5666198730469,
+              1512.8077697753906,
+              724.1316528320312
+            ],
+            "det_conf": 0.1917910873889923,
+            "source": "feeler_slice_640",
+            "gate_conf": 0.9912340044975281,
+            "area_fraction": 0.00041506006963784397,
+            "acceptance": "strong"
+          }
+        }
+      },
+      {
+        "number": 424,
+        "name": "部分工具-远景4",
+        "expected": [
+          4,
+          5,
+          6,
+          8,
+          11,
+          12
+        ],
+        "predicted": [
+          4,
+          5,
+          6,
+          8,
+          11,
+          12
+        ],
+        "missed": [],
+        "extra": [],
+        "exact": true,
+        "elapsed_ms": 10311,
+        "detections": [
+          {
+            "class_id": 4,
+            "name": "feeler_gauge",
+            "confidence": 0.9708,
+            "detector_confidence": 0.188,
+            "inference_scale": "feeler_fallback_640+1280",
+            "feeler_fallback": true,
+            "box": [
+              2886.0,
+              1491.8,
+              3055.8,
+              1527.5
+            ]
+          },
+          {
+            "class_id": 5,
+            "name": "cable_grip",
+            "confidence": 0.9249,
+            "detector_confidence": 0.9638,
+            "inference_scale": 1920,
+            "feeler_fallback": false,
+            "box": [
+              2108.4,
+              1798.1,
+              2607.9,
+              2524.5
+            ]
+          },
+          {
+            "class_id": 6,
+            "name": "angle_grinder",
+            "confidence": 0.9506,
+            "detector_confidence": 0.563,
+            "inference_scale": 1920,
+            "feeler_fallback": false,
+            "box": [
+              2663.8,
+              1682.9,
+              3116.2,
+              1848.0
+            ]
+          },
+          {
+            "class_id": 8,
+            "name": "blower",
+            "confidence": 0.9459,
+            "detector_confidence": 0.8947,
+            "inference_scale": 1280,
+            "feeler_fallback": false,
+            "box": [
+              2509.0,
+              1802.7,
+              3232.7,
+              2074.4
+            ]
+          },
+          {
+            "class_id": 11,
+            "name": "impact_wrench",
+            "confidence": 0.9681,
+            "detector_confidence": 0.5688,
+            "inference_scale": 1920,
+            "feeler_fallback": false,
+            "box": [
+              2809.3,
+              1303.7,
+              3080.7,
+              1426.2
+            ]
+          },
+          {
+            "class_id": 12,
+            "name": "track_gauge",
+            "confidence": 0.9229,
+            "detector_confidence": 0.8344,
+            "inference_scale": 1280,
+            "feeler_fallback": false,
+            "box": [
+              1866.1,
+              1461.9,
+              3669.5,
+              1719.9
+            ]
+          }
+        ],
+        "suppressed_feelers": [],
+        "feeler_fallback": {
+          "triggered": true,
+          "tile_count": 20,
+          "candidate_count": 18,
+          "accepted_count": 1,
+          "candidates": [
+            {
+              "xyxy": [
+                1326.8743896484375,
+                686.011962890625,
+                1404.9644775390625,
+                702.4527587890625
+              ],
+              "det_conf": 0.18796603381633759,
+              "source": "feeler_standard_low_threshold",
+              "gate_conf": 0.9708280563354492,
+              "area_fraction": 0.00029379558360354685,
+              "acceptance": "strong"
+            },
+            {
+              "xyxy": [
+                831.1073608398438,
+                1083.2049369812012,
+                849.7166442871094,
+                1089.391523361206
+              ],
+              "det_conf": 0.005635032430291176,
+              "source": "feeler_slice_640",
+              "gate_conf": 0.9434607028961182,
+              "area_fraction": 2.634554854928782e-05,
+              "acceptance": null
+            },
+            {
+              "xyxy": [
+                933.7522277832031,
+                1075.2350463867188,
+                967.7707214355469,
+                1087.7910766601562
+              ],
+              "det_conf": 0.003909113816916943,
+              "source": "feeler_slice_640",
+              "gate_conf": 0.5220734477043152,
+              "area_fraction": 9.774486401480337e-05,
+              "acceptance": null
+            },
+            {
+              "xyxy": [
+                1991.0385131835938,
+                1444.5059509277344,
+                2079.8721923828125,
+                1598.6879272460938
+              ],
+              "det_conf": 0.00250718230381608,
+              "source": "feeler_slice_640",
+              "gate_conf": 0.003573294263333082,
+              "area_fraction": 0.0031342798546807903,
+              "acceptance": null
+            },
+            {
+              "xyxy": [
+                1958.220962524414,
+                1322.7997436523438,
+                2137.6118774414062,
+                1600.0
+              ],
+              "det_conf": 0.0019768397323787212,
+              "source": "feeler_slice_640",
+              "gate_conf": 0.0059828986413776875,
+              "area_fraction": 0.01137943202654301,
+              "acceptance": null
+            },
+            {
+              "xyxy": [
+                2146.4070434570312,
+                908.4240112304688,
+                2437.1326904296875,
+                1120.0
+              ],
+              "det_conf": 0.0016657781088724732,
+              "source": "feeler_slice_640",
+              "gate_conf": 0.006489698775112629,
+              "area_fraction": 0.014075902126103322,
+              "acceptance": null
+            },
+            {
+              "xyxy": [
+                1876.58740234375,
+                481.4131774902344,
+                2010.562255859375,
+                638.6640014648438
+              ],
+              "det_conf": 0.0015525122871622443,
+              "source": "feeler_slice_640",
+              "gate_conf": 0.030477548018097878,
+              "area_fraction": 0.00482106219500806,
+              "acceptance": null
+            },
+            {
+              "xyxy": [
+                2006.8814392089844,
+                1538.3837280273438,
+                2391.423095703125,
+                1707.0
+              ],
+              "det_conf": 0.001534088863991201,
+              "source": "feeler_slice_640",
+              "gate_conf": 0.07504380494356155,
+              "area_fraction": 0.014837795780296155,
+              "acceptance": null
+            },
+            {
+              "xyxy": [
+                1204.553955078125,
+                844.958740234375,
+                1397.8099365234375,
+                877.4583129882812
+              ],
+              "det_conf": 0.0014410443836823106,
+              "source": "feeler_standard_low_threshold",
+              "gate_conf": 0.19894392788410187,
+              "area_fraction": 0.0014372658604984735,
+              "acceptance": null
+            },
+            {
+              "xyxy": [
+                1905.0054016113281,
+                529.34423828125,
+                2071.4918212890625,
+                638.734619140625
+              ],
+              "det_conf": 0.0014120988780632615,
+              "source": "feeler_slice_640",
+              "gate_conf": 0.060960207134485245,
+              "area_fraction": 0.004167584957267206,
+              "acceptance": null
+            },
+            {
+              "xyxy": [
+                1256.0465087890625,
+                747.024658203125,
+                1377.9588623046875,
+                776.4963989257812
+              ],
+              "det_conf": 0.0012611239217221737,
+              "source": "feeler_standard_low_threshold",
+              "gate_conf": 0.6093289256095886,
+              "area_fraction": 0.0008222048169534706,
+              "acceptance": null
+            },
+            {
+              "xyxy": [
+                409.5022888183594,
+                0.0,
+                622.1740112304688,
+                455.476806640625
+              ],
+              "det_conf": 0.0012499397853389382,
+              "source": "feeler_slice_640",
+              "gate_conf": 0.010124274529516697,
+              "area_fraction": 0.02216677581901477,
+              "acceptance": null
+            },
+            {
+              "xyxy": [
+                2060.4391174316406,
+                725.2903137207031,
+                2235.7481079101562,
+                1028.6290283203125
+              ],
+              "det_conf": 0.0012469686334952712,
+              "source": "feeler_slice_640",
+              "gate_conf": 0.015515479259192944,
+              "area_fraction": 0.01216910237018254,
+              "acceptance": null
+            },
+            {
+              "xyxy": [
+                575.8429565429688,
+                967.1488265991211,
+                639.2053833007812,
+                1098.6806335449219
+              ],
+              "det_conf": 0.0011475802166387439,
+              "source": "feeler_slice_640",
+              "gate_conf": 0.001405146555043757,
+              "area_fraction": 0.0019071686630249606,
+              "acceptance": null
+            },
+            {
+              "xyxy": [
+                1440.3196640014648,
+                1118.8472137451172,
+                1557.5040893554688,
+                1197.6860046386719
+              ],
+              "det_conf": 0.0011158649576827884,
+              "source": "feeler_slice_640",
+              "gate_conf": 0.1648176610469818,
+              "area_fraction": 0.002114152754848071,
+              "acceptance": null
+            },
+            {
+              "xyxy": [
+                2394.7671508789062,
+                0.0,
+                2520.5277709960938,
+                330.448486328125
+              ],
+              "det_conf": 0.0011105012381449342,
+              "source": "feeler_slice_640",
+              "gate_conf": 0.005598206073045731,
+              "area_fraction": 0.009509878111592651,
+              "acceptance": null
+            },
+            {
+              "xyxy": [
+                1440.0,
+                664.3650360107422,
+                1550.2902221679688,
+                954.36328125
+              ],
+              "det_conf": 0.0010380079038441181,
+              "source": "feeler_slice_640",
+              "gate_conf": 0.021225105971097946,
+              "area_fraction": 0.007319120463477324,
+              "acceptance": null
+            },
+            {
+              "xyxy": [
+                1920.0,
+                349.5177001953125,
+                2089.2823181152344,
+                640.0
+              ],
+              "det_conf": 0.001028534141369164,
+              "source": "feeler_slice_640",
+              "gate_conf": 0.03528360649943352,
+              "area_fraction": 0.011252727071063543,
+              "acceptance": null
+            }
+          ],
+          "selected": {
+            "xyxy": [
+              1326.8743896484375,
+              686.011962890625,
+              1404.9644775390625,
+              702.4527587890625
+            ],
+            "det_conf": 0.18796603381633759,
+            "source": "feeler_standard_low_threshold",
+            "gate_conf": 0.9708280563354492,
+            "area_fraction": 0.00029379558360354685,
+            "acceptance": "strong"
+          }
+        }
+      },
+      {
+        "number": 444,
+        "name": "部分工具-远景5",
+        "expected": [
+          6,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "predicted": [
+          3,
+          6,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "missed": [],
+        "extra": [
+          3
+        ],
+        "exact": false,
+        "elapsed_ms": 11644,
+        "detections": [
+          {
+            "class_id": 3,
+            "name": "chipping_hammer",
+            "confidence": 0.9403,
+            "detector_confidence": 0.0391,
+            "inference_scale": 1280,
+            "feeler_fallback": false,
+            "box": [
+              2685.1,
+              2329.3,
+              2802.7,
+              2625.4
+            ]
+          },
+          {
+            "class_id": 6,
+            "name": "angle_grinder",
+            "confidence": 0.9235,
+            "detector_confidence": 0.9569,
+            "inference_scale": 1920,
+            "feeler_fallback": false,
+            "box": [
+              2985.5,
+              1675.1,
+              3168.3,
+              1895.3
+            ]
+          },
+          {
+            "class_id": 8,
+            "name": "blower",
+            "confidence": 0.977,
+            "detector_confidence": 0.9832,
+            "inference_scale": 1920,
+            "feeler_fallback": false,
+            "box": [
+              2685.0,
+              1603.1,
+              2909.0,
+              1923.8
+            ]
+          },
+          {
+            "class_id": 9,
+            "name": "torque_wrench",
+            "confidence": 0.9572,
+            "detector_confidence": 0.2272,
+            "inference_scale": 1920,
+            "feeler_fallback": false,
+            "box": [
+              2061.1,
+              1625.0,
+              2234.7,
+              1970.3
+            ]
+          },
+          {
+            "class_id": 10,
+            "name": "long_pick_hammer",
+            "confidence": 0.9764,
+            "detector_confidence": 0.8652,
+            "inference_scale": 1920,
+            "feeler_fallback": false,
+            "box": [
+              1821.1,
+              1659.7,
+              2119.1,
+              2110.8
+            ]
+          },
+          {
+            "class_id": 11,
+            "name": "impact_wrench",
+            "confidence": 0.9638,
+            "detector_confidence": 0.9828,
+            "inference_scale": 1920,
+            "feeler_fallback": false,
+            "box": [
+              2268.4,
+              1704.7,
+              2526.5,
+              1887.7
+            ]
+          },
+          {
+            "class_id": 12,
+            "name": "track_gauge",
+            "confidence": 0.9705,
+            "detector_confidence": 0.6941,
+            "inference_scale": 1280,
+            "feeler_fallback": false,
+            "box": [
+              3085.5,
+              1420.8,
+              3580.9,
+              2174.2
+            ]
+          }
+        ],
+        "suppressed_feelers": [],
+        "feeler_fallback": {
+          "triggered": true,
+          "tile_count": 20,
+          "candidate_count": 23,
+          "accepted_count": 0,
+          "candidates": [
+            {
+              "xyxy": [
+                0.9010820388793945,
+                781.918701171875,
+                31.570634841918945,
+                820.514404296875
+              ],
+              "det_conf": 0.02252340503036976,
+              "source": "feeler_standard_low_threshold",
+              "gate_conf": 0.050912678241729736,
+              "area_fraction": 0.00027087748859535785,
+              "acceptance": null
+            },
+            {
+              "xyxy": [
+                1695.2384033203125,
+                815.4044799804688,
+                1721.4511108398438,
+                854.9055786132812
+              ],
+              "det_conf": 0.0040333145298063755,
+              "source": "feeler_slice_640",
+              "gate_conf": 0.9541585445404053,
+              "area_fraction": 0.00023694501161624693,
+              "acceptance": null
+            },
+            {
+              "xyxy": [
+                969.0537567138672,
+                480.0,
+                1281.2905883789062,
+                672.5178985595703
+              ],
+              "det_conf": 0.002278839237987995,
+              "source": "feeler_slice_640",
+              "gate_conf": 0.011195880360901356,
+              "area_fraction": 0.013755670283449496,
+              "acceptance": null
+            },
+            {
+              "xyxy": [
+                1093.9378662109375,
+                1362.9923095703125,
+                1253.3536071777344,
+                1417.4674987792969
+              ],
+              "det_conf": 0.00176814547739923,
+              "source": "feeler_slice_640",
+              "gate_conf": 0.01835322380065918,
+              "area_fraction": 0.0019872681083536316,
+              "acceptance": null
+            },
+            {
+              "xyxy": [
+                610.5942840576172,
+                480.0,
+                922.4487609863281,
+                722.0394592285156
+              ],
+              "det_conf": 0.001683948328718543,
+              "source": "feeler_slice_640",
+              "gate_conf": 0.02207418717443943,
+              "area_fraction": 0.017272876609598527,
+              "acceptance": null
+            },
+            {
+              "xyxy": [
+                2191.423583984375,
+                138.3104248046875,
+                2238.844512939453,
+                199.8031005859375
+              ],
+              "det_conf": 0.0016658501699566841,
+              "source": "feeler_slice_640",
+              "gate_conf": 0.2791191041469574,
+              "area_fraction": 0.0006672982135783514,
+              "acceptance": null
+            },
+            {
+              "xyxy": [
+                1095.3558807373047,
+                1084.8695678710938,
+                1114.5132141113281,
+                1089.60009765625
+              ],
+              "det_conf": 0.0014900132082402706,
+              "source": "feeler_slice_640",
+              "gate_conf": 0.6300926804542542,
+              "area_fraction": 2.073821400162606e-05,
+              "acceptance": null
+            },
+            {
+              "xyxy": [
+                2209.698028564453,
+                1643.0784301757812,
+                2535.118896484375,
+                1707.0
+              ],
+              "det_conf": 0.001483279513195157,
+              "source": "feeler_slice_640",
+              "gate_conf": 0.01707991398870945,
+              "area_fraction": 0.004760135821937508,
+              "acceptance": null
+            },
+            {
+              "xyxy": [
+                960.1148221492767,
+                767.4961853027344,
+                971.2397384643555,
+                784.7344665527344
+              ],
+              "det_conf": 0.001414899481460452,
+              "source": "feeler_slice_640",
+              "gate_conf": 0.00982151459902525,
+              "area_fraction": 4.388511375998665e-05,
+              "acceptance": null
+            },
+            {
+              "xyxy": [
+                833.4459838867188,
+                751.0258178710938,
+                1037.8294677734375,
+                968.1151733398438
+              ],
+              "det_conf": 0.0013956145849078894,
+              "source": "feeler_standard_low_threshold",
+              "gate_conf": 0.024529431015253067,
+              "area_fraction": 0.010153384681052612,
+              "acceptance": null
+            },
+            {
+              "xyxy": [
+                488.4127197265625,
+                0.0,
+                640.0,
+                370.1785888671875
+              ],
+              "det_conf": 0.0013279995182529092,
+              "source": "feeler_slice_640",
+              "gate_conf": 0.008100934326648712,
+              "area_fraction": 0.012841050980758445,
+              "acceptance": null
+            },
+            {
+              "xyxy": [
+                960.0,
+                42.54804229736328,
+                1076.6427917480469,
+                218.68707275390625
+              ],
+              "det_conf": 0.001323880162090063,
+              "source": "feeler_slice_640",
+              "gate_conf": 0.32494860887527466,
+              "area_fraction": 0.0047015387577450905,
+              "acceptance": null
+            },
+            {
+              "xyxy": [
+                10.387725830078125,
+                610.1616821289062,
+                364.906982421875,
+                854.7943420410156
+              ],
+              "det_conf": 0.0012422759318724275,
+              "source": "feeler_slice_640",
+              "gate_conf": 0.022061225026845932,
+              "area_fraction": 0.0198463561644412,
+              "acceptance": null
+            },
+            {
+              "xyxy": [
+                125.27543640136719,
+                1067.4057006835938,
+                539.8828735351562,
+                1120.0
+              ],
+              "det_conf": 0.001206778222694993,
+              "source": "feeler_slice_640",
+              "gate_conf": 0.017977764829993248,
+              "area_fraction": 0.004990019873915904,
+              "acceptance": null
+            },
+            {
+              "xyxy": [
+                1233.2261962890625,
+                1075.689697265625,
+                1288.633544921875,
+                1209.5115966796875
+              ],
+              "det_conf": 0.0011462037218734622,
+              "source": "feeler_standard_low_threshold",
+              "gate_conf": 0.011861249804496765,
+              "area_fraction": 0.0016967625575617237,
+              "acceptance": null
+            },
+            {
+              "xyxy": [
+                740.132080078125,
+                0.0,
+                1113.7230224609375,
+                506.9546813964844
+              ],
+              "det_conf": 0.0011391297448426485,
+              "source": "feeler_slice_640",
+              "gate_conf": 0.02055221237242222,
+              "area_fraction": 0.043340307641396424,
+              "acceptance": null
+            },
+            {
+              "xyxy": [
+                654.2236480712891,
+                410.803955078125,
+                916.1126708984375,
+                568.9804077148438
+              ],
+              "det_conf": 0.0011136264074593782,
+              "source": "feeler_slice_640",
+              "gate_conf": 0.01577039621770382,
+              "area_fraction": 0.009479504571089403,
+              "acceptance": null
+            },
+            {
+              "xyxy": [
+                825.365966796875,
+                1163.0374145507812,
+                1045.4548950195312,
+                1249.5268096923828
+              ],
+              "det_conf": 0.0010878841858357191,
+              "source": "feeler_slice_640",
+              "gate_conf": 0.0006306583527475595,
+              "area_fraction": 0.004355996970045424,
+              "acceptance": null
+            },
+            {
+              "xyxy": [
+                2172.7025604248047,
+                580.7724609375,
+                2543.75439453125,
+                869.810546875
+              ],
+              "det_conf": 0.001052690902724862,
+              "source": "feeler_slice_640",
+              "gate_conf": 0.018878621980547905,
+              "area_fraction": 0.02454235132765033,
+              "acceptance": null
+            },
+            {
+              "xyxy": [
+                234.54454040527344,
+                1076.2609786987305,
+                392.40130615234375,
+                1116.836166381836
+              ],
+              "det_conf": 0.0010272092185914516,
+              "source": "feeler_slice_640",
+              "gate_conf": 0.0610659159719944,
+              "area_fraction": 0.001465717426688679,
+              "acceptance": null
+            }
+          ],
+          "reason": "no_candidate_passed_suppression"
+        }
+      }
+    ]
+  },
+  "environment": {
+    "image_count": 76,
+    "zero_detection_images": 76,
+    "false_positive_images": 0,
+    "class_counts": {},
+    "images": [
+      {
+        "number": 65,
+        "file": "DSC_0065.JPG",
+        "detection_count": 0,
+        "classes": [],
+        "elapsed_ms": 1913,
+        "suppressed_feelers": [],
+        "feeler_fallback": {
+          "triggered": false,
+          "reason": "insufficient_tool_context"
+        }
+      },
+      {
+        "number": 66,
+        "file": "DSC_0066.JPG",
+        "detection_count": 0,
+        "classes": [],
+        "elapsed_ms": 2126,
+        "suppressed_feelers": [],
+        "feeler_fallback": {
+          "triggered": false,
+          "reason": "insufficient_tool_context"
+        }
+      },
+      {
+        "number": 67,
+        "file": "DSC_0067.JPG",
+        "detection_count": 0,
+        "classes": [],
+        "elapsed_ms": 1358,
+        "suppressed_feelers": [],
+        "feeler_fallback": {
+          "triggered": false,
+          "reason": "insufficient_tool_context"
+        }
+      },
+      {
+        "number": 68,
+        "file": "DSC_0068.JPG",
+        "detection_count": 0,
+        "classes": [],
+        "elapsed_ms": 1376,
+        "suppressed_feelers": [],
+        "feeler_fallback": {
+          "triggered": false,
+          "reason": "insufficient_tool_context"
+        }
+      },
+      {
+        "number": 69,
+        "file": "DSC_0069.JPG",
+        "detection_count": 0,
+        "classes": [],
+        "elapsed_ms": 1573,
+        "suppressed_feelers": [],
+        "feeler_fallback": {
+          "triggered": false,
+          "reason": "insufficient_tool_context"
+        }
+      },
+      {
+        "number": 70,
+        "file": "DSC_0070.JPG",
+        "detection_count": 0,
+        "classes": [],
+        "elapsed_ms": 1346,
+        "suppressed_feelers": [],
+        "feeler_fallback": {
+          "triggered": false,
+          "reason": "insufficient_tool_context"
+        }
+      },
+      {
+        "number": 71,
+        "file": "DSC_0071.JPG",
+        "detection_count": 0,
+        "classes": [],
+        "elapsed_ms": 1484,
+        "suppressed_feelers": [],
+        "feeler_fallback": {
+          "triggered": false,
+          "reason": "insufficient_tool_context"
+        }
+      },
+      {
+        "number": 72,
+        "file": "DSC_0072.JPG",
+        "detection_count": 0,
+        "classes": [],
+        "elapsed_ms": 1284,
+        "suppressed_feelers": [],
+        "feeler_fallback": {
+          "triggered": false,
+          "reason": "insufficient_tool_context"
+        }
+      },
+      {
+        "number": 73,
+        "file": "DSC_0073.JPG",
+        "detection_count": 0,
+        "classes": [],
+        "elapsed_ms": 1318,
+        "suppressed_feelers": [],
+        "feeler_fallback": {
+          "triggered": false,
+          "reason": "insufficient_tool_context"
+        }
+      },
+      {
+        "number": 74,
+        "file": "DSC_0074.JPG",
+        "detection_count": 0,
+        "classes": [],
+        "elapsed_ms": 1768,
+        "suppressed_feelers": [],
+        "feeler_fallback": {
+          "triggered": false,
+          "reason": "insufficient_tool_context"
+        }
+      },
+      {
+        "number": 75,
+        "file": "DSC_0075.JPG",
+        "detection_count": 0,
+        "classes": [],
+        "elapsed_ms": 1173,
+        "suppressed_feelers": [],
+        "feeler_fallback": {
+          "triggered": false,
+          "reason": "insufficient_tool_context"
+        }
+      },
+      {
+        "number": 76,
+        "file": "DSC_0076.JPG",
+        "detection_count": 0,
+        "classes": [],
+        "elapsed_ms": 1168,
+        "suppressed_feelers": [],
+        "feeler_fallback": {
+          "triggered": false,
+          "reason": "insufficient_tool_context"
+        }
+      },
+      {
+        "number": 77,
+        "file": "DSC_0077.JPG",
+        "detection_count": 0,
+        "classes": [],
+        "elapsed_ms": 1744,
+        "suppressed_feelers": [],
+        "feeler_fallback": {
+          "triggered": false,
+          "reason": "insufficient_tool_context"
+        }
+      },
+      {
+        "number": 78,
+        "file": "DSC_0078.JPG",
+        "detection_count": 0,
+        "classes": [],
+        "elapsed_ms": 1400,
+        "suppressed_feelers": [],
+        "feeler_fallback": {
+          "triggered": false,
+          "reason": "insufficient_tool_context"
+        }
+      },
+      {
+        "number": 79,
+        "file": "DSC_0079.JPG",
+        "detection_count": 0,
+        "classes": [],
+        "elapsed_ms": 1803,
+        "suppressed_feelers": [],
+        "feeler_fallback": {
+          "triggered": false,
+          "reason": "insufficient_tool_context"
+        }
+      },
+      {
+        "number": 80,
+        "file": "DSC_0080.JPG",
+        "detection_count": 0,
+        "classes": [],
+        "elapsed_ms": 1310,
+        "suppressed_feelers": [],
+        "feeler_fallback": {
+          "triggered": false,
+          "reason": "insufficient_tool_context"
+        }
+      },
+      {
+        "number": 81,
+        "file": "DSC_0081.JPG",
+        "detection_count": 0,
+        "classes": [],
+        "elapsed_ms": 1514,
+        "suppressed_feelers": [],
+        "feeler_fallback": {
+          "triggered": false,
+          "reason": "insufficient_tool_context"
+        }
+      },
+      {
+        "number": 82,
+        "file": "DSC_0082.JPG",
+        "detection_count": 0,
+        "classes": [],
+        "elapsed_ms": 1511,
+        "suppressed_feelers": [],
+        "feeler_fallback": {
+          "triggered": false,
+          "reason": "insufficient_tool_context"
+        }
+      },
+      {
+        "number": 83,
+        "file": "DSC_0083.JPG",
+        "detection_count": 0,
+        "classes": [],
+        "elapsed_ms": 1587,
+        "suppressed_feelers": [],
+        "feeler_fallback": {
+          "triggered": false,
+          "reason": "insufficient_tool_context"
+        }
+      },
+      {
+        "number": 84,
+        "file": "DSC_0084.JPG",
+        "detection_count": 0,
+        "classes": [],
+        "elapsed_ms": 1510,
+        "suppressed_feelers": [],
+        "feeler_fallback": {
+          "triggered": false,
+          "reason": "insufficient_tool_context"
+        }
+      },
+      {
+        "number": 85,
+        "file": "DSC_0085.JPG",
+        "detection_count": 0,
+        "classes": [],
+        "elapsed_ms": 1362,
+        "suppressed_feelers": [],
+        "feeler_fallback": {
+          "triggered": false,
+          "reason": "insufficient_tool_context"
+        }
+      },
+      {
+        "number": 86,
+        "file": "DSC_0086.JPG",
+        "detection_count": 0,
+        "classes": [],
+        "elapsed_ms": 1486,
+        "suppressed_feelers": [],
+        "feeler_fallback": {
+          "triggered": false,
+          "reason": "insufficient_tool_context"
+        }
+      },
+      {
+        "number": 87,
+        "file": "DSC_0087.JPG",
+        "detection_count": 0,
+        "classes": [],
+        "elapsed_ms": 1481,
+        "suppressed_feelers": [],
+        "feeler_fallback": {
+          "triggered": false,
+          "reason": "insufficient_tool_context"
+        }
+      },
+      {
+        "number": 88,
+        "file": "DSC_0088.JPG",
+        "detection_count": 0,
+        "classes": [],
+        "elapsed_ms": 1857,
+        "suppressed_feelers": [],
+        "feeler_fallback": {
+          "triggered": false,
+          "reason": "insufficient_tool_context"
+        }
+      },
+      {
+        "number": 89,
+        "file": "DSC_0089.JPG",
+        "detection_count": 0,
+        "classes": [],
+        "elapsed_ms": 1572,
+        "suppressed_feelers": [],
+        "feeler_fallback": {
+          "triggered": false,
+          "reason": "insufficient_tool_context"
+        }
+      },
+      {
+        "number": 90,
+        "file": "DSC_0090.JPG",
+        "detection_count": 0,
+        "classes": [],
+        "elapsed_ms": 1351,
+        "suppressed_feelers": [],
+        "feeler_fallback": {
+          "triggered": false,
+          "reason": "insufficient_tool_context"
+        }
+      },
+      {
+        "number": 91,
+        "file": "DSC_0091.JPG",
+        "detection_count": 0,
+        "classes": [],
+        "elapsed_ms": 1553,
+        "suppressed_feelers": [],
+        "feeler_fallback": {
+          "triggered": false,
+          "reason": "insufficient_tool_context"
+        }
+      },
+      {
+        "number": 92,
+        "file": "DSC_0092.JPG",
+        "detection_count": 0,
+        "classes": [],
+        "elapsed_ms": 1531,
+        "suppressed_feelers": [],
+        "feeler_fallback": {
+          "triggered": false,
+          "reason": "insufficient_tool_context"
+        }
+      },
+      {
+        "number": 93,
+        "file": "DSC_0093.JPG",
+        "detection_count": 0,
+        "classes": [],
+        "elapsed_ms": 1777,
+        "suppressed_feelers": [],
+        "feeler_fallback": {
+          "triggered": false,
+          "reason": "insufficient_tool_context"
+        }
+      },
+      {
+        "number": 94,
+        "file": "DSC_0094.JPG",
+        "detection_count": 0,
+        "classes": [],
+        "elapsed_ms": 1375,
+        "suppressed_feelers": [],
+        "feeler_fallback": {
+          "triggered": false,
+          "reason": "insufficient_tool_context"
+        }
+      },
+      {
+        "number": 95,
+        "file": "DSC_0095.JPG",
+        "detection_count": 0,
+        "classes": [],
+        "elapsed_ms": 1290,
+        "suppressed_feelers": [],
+        "feeler_fallback": {
+          "triggered": false,
+          "reason": "insufficient_tool_context"
+        }
+      },
+      {
+        "number": 96,
+        "file": "DSC_0096.JPG",
+        "detection_count": 0,
+        "classes": [],
+        "elapsed_ms": 1545,
+        "suppressed_feelers": [],
+        "feeler_fallback": {
+          "triggered": false,
+          "reason": "insufficient_tool_context"
+        }
+      },
+      {
+        "number": 97,
+        "file": "DSC_0097.JPG",
+        "detection_count": 0,
+        "classes": [],
+        "elapsed_ms": 2069,
+        "suppressed_feelers": [],
+        "feeler_fallback": {
+          "triggered": false,
+          "reason": "insufficient_tool_context"
+        }
+      },
+      {
+        "number": 98,
+        "file": "DSC_0098.JPG",
+        "detection_count": 0,
+        "classes": [],
+        "elapsed_ms": 1486,
+        "suppressed_feelers": [],
+        "feeler_fallback": {
+          "triggered": false,
+          "reason": "insufficient_tool_context"
+        }
+      },
+      {
+        "number": 99,
+        "file": "DSC_0099.JPG",
+        "detection_count": 0,
+        "classes": [],
+        "elapsed_ms": 1578,
+        "suppressed_feelers": [],
+        "feeler_fallback": {
+          "triggered": false,
+          "reason": "insufficient_tool_context"
+        }
+      },
+      {
+        "number": 100,
+        "file": "DSC_0100.JPG",
+        "detection_count": 0,
+        "classes": [],
+        "elapsed_ms": 1360,
+        "suppressed_feelers": [],
+        "feeler_fallback": {
+          "triggered": false,
+          "reason": "insufficient_tool_context"
+        }
+      },
+      {
+        "number": 101,
+        "file": "DSC_0101.JPG",
+        "detection_count": 0,
+        "classes": [],
+        "elapsed_ms": 1608,
+        "suppressed_feelers": [],
+        "feeler_fallback": {
+          "triggered": false,
+          "reason": "insufficient_tool_context"
+        }
+      },
+      {
+        "number": 102,
+        "file": "DSC_0102.JPG",
+        "detection_count": 0,
+        "classes": [],
+        "elapsed_ms": 1933,
+        "suppressed_feelers": [],
+        "feeler_fallback": {
+          "triggered": false,
+          "reason": "insufficient_tool_context"
+        }
+      },
+      {
+        "number": 103,
+        "file": "DSC_0103.JPG",
+        "detection_count": 0,
+        "classes": [],
+        "elapsed_ms": 1466,
+        "suppressed_feelers": [],
+        "feeler_fallback": {
+          "triggered": false,
+          "reason": "insufficient_tool_context"
+        }
+      },
+      {
+        "number": 104,
+        "file": "DSC_0104.JPG",
+        "detection_count": 0,
+        "classes": [],
+        "elapsed_ms": 1711,
+        "suppressed_feelers": [],
+        "feeler_fallback": {
+          "triggered": false,
+          "reason": "insufficient_tool_context"
+        }
+      },
+      {
+        "number": 105,
+        "file": "DSC_0105.JPG",
+        "detection_count": 0,
+        "classes": [],
+        "elapsed_ms": 1359,
+        "suppressed_feelers": [],
+        "feeler_fallback": {
+          "triggered": false,
+          "reason": "insufficient_tool_context"
+        }
+      },
+      {
+        "number": 106,
+        "file": "DSC_0106.JPG",
+        "detection_count": 0,
+        "classes": [],
+        "elapsed_ms": 1501,
+        "suppressed_feelers": [],
+        "feeler_fallback": {
+          "triggered": false,
+          "reason": "insufficient_tool_context"
+        }
+      },
+      {
+        "number": 107,
+        "file": "DSC_0107.JPG",
+        "detection_count": 0,
+        "classes": [],
+        "elapsed_ms": 1898,
+        "suppressed_feelers": [],
+        "feeler_fallback": {
+          "triggered": false,
+          "reason": "insufficient_tool_context"
+        }
+      },
+      {
+        "number": 108,
+        "file": "DSC_0108.JPG",
+        "detection_count": 0,
+        "classes": [],
+        "elapsed_ms": 1703,
+        "suppressed_feelers": [],
+        "feeler_fallback": {
+          "triggered": false,
+          "reason": "insufficient_tool_context"
+        }
+      },
+      {
+        "number": 109,
+        "file": "DSC_0109.JPG",
+        "detection_count": 0,
+        "classes": [],
+        "elapsed_ms": 1625,
+        "suppressed_feelers": [],
+        "feeler_fallback": {
+          "triggered": false,
+          "reason": "insufficient_tool_context"
+        }
+      },
+      {
+        "number": 110,
+        "file": "DSC_0110.JPG",
+        "detection_count": 0,
+        "classes": [],
+        "elapsed_ms": 1957,
+        "suppressed_feelers": [],
+        "feeler_fallback": {
+          "triggered": false,
+          "reason": "insufficient_tool_context"
+        }
+      },
+      {
+        "number": 111,
+        "file": "DSC_0111.JPG",
+        "detection_count": 0,
+        "classes": [],
+        "elapsed_ms": 1751,
+        "suppressed_feelers": [],
+        "feeler_fallback": {
+          "triggered": false,
+          "reason": "insufficient_tool_context"
+        }
+      },
+      {
+        "number": 112,
+        "file": "DSC_0112.JPG",
+        "detection_count": 0,
+        "classes": [],
+        "elapsed_ms": 1950,
+        "suppressed_feelers": [],
+        "feeler_fallback": {
+          "triggered": false,
+          "reason": "insufficient_tool_context"
+        }
+      },
+      {
+        "number": 113,
+        "file": "DSC_0113.JPG",
+        "detection_count": 0,
+        "classes": [],
+        "elapsed_ms": 1278,
+        "suppressed_feelers": [],
+        "feeler_fallback": {
+          "triggered": false,
+          "reason": "insufficient_tool_context"
+        }
+      },
+      {
+        "number": 114,
+        "file": "DSC_0114.JPG",
+        "detection_count": 0,
+        "classes": [],
+        "elapsed_ms": 1776,
+        "suppressed_feelers": [],
+        "feeler_fallback": {
+          "triggered": false,
+          "reason": "insufficient_tool_context"
+        }
+      },
+      {
+        "number": 115,
+        "file": "DSC_0115.JPG",
+        "detection_count": 0,
+        "classes": [],
+        "elapsed_ms": 1767,
+        "suppressed_feelers": [],
+        "feeler_fallback": {
+          "triggered": false,
+          "reason": "insufficient_tool_context"
+        }
+      },
+      {
+        "number": 116,
+        "file": "DSC_0116.JPG",
+        "detection_count": 0,
+        "classes": [],
+        "elapsed_ms": 1675,
+        "suppressed_feelers": [],
+        "feeler_fallback": {
+          "triggered": false,
+          "reason": "insufficient_tool_context"
+        }
+      },
+      {
+        "number": 117,
+        "file": "DSC_0117.JPG",
+        "detection_count": 0,
+        "classes": [],
+        "elapsed_ms": 2030,
+        "suppressed_feelers": [],
+        "feeler_fallback": {
+          "triggered": false,
+          "reason": "insufficient_tool_context"
+        }
+      },
+      {
+        "number": 118,
+        "file": "DSC_0118.JPG",
+        "detection_count": 0,
+        "classes": [],
+        "elapsed_ms": 1795,
+        "suppressed_feelers": [],
+        "feeler_fallback": {
+          "triggered": false,
+          "reason": "insufficient_tool_context"
+        }
+      },
+      {
+        "number": 119,
+        "file": "DSC_0119.JPG",
+        "detection_count": 0,
+        "classes": [],
+        "elapsed_ms": 1850,
+        "suppressed_feelers": [],
+        "feeler_fallback": {
+          "triggered": false,
+          "reason": "insufficient_tool_context"
+        }
+      },
+      {
+        "number": 120,
+        "file": "DSC_0120.JPG",
+        "detection_count": 0,
+        "classes": [],
+        "elapsed_ms": 2023,
+        "suppressed_feelers": [],
+        "feeler_fallback": {
+          "triggered": false,
+          "reason": "insufficient_tool_context"
+        }
+      },
+      {
+        "number": 121,
+        "file": "DSC_0121.JPG",
+        "detection_count": 0,
+        "classes": [],
+        "elapsed_ms": 1432,
+        "suppressed_feelers": [],
+        "feeler_fallback": {
+          "triggered": false,
+          "reason": "insufficient_tool_context"
+        }
+      },
+      {
+        "number": 122,
+        "file": "DSC_0122.JPG",
+        "detection_count": 0,
+        "classes": [],
+        "elapsed_ms": 1665,
+        "suppressed_feelers": [],
+        "feeler_fallback": {
+          "triggered": false,
+          "reason": "insufficient_tool_context"
+        }
+      },
+      {
+        "number": 123,
+        "file": "DSC_0123.JPG",
+        "detection_count": 0,
+        "classes": [],
+        "elapsed_ms": 1799,
+        "suppressed_feelers": [],
+        "feeler_fallback": {
+          "triggered": false,
+          "reason": "insufficient_tool_context"
+        }
+      },
+      {
+        "number": 124,
+        "file": "DSC_0124.JPG",
+        "detection_count": 0,
+        "classes": [],
+        "elapsed_ms": 1766,
+        "suppressed_feelers": [],
+        "feeler_fallback": {
+          "triggered": false,
+          "reason": "insufficient_tool_context"
+        }
+      },
+      {
+        "number": 125,
+        "file": "DSC_0125.JPG",
+        "detection_count": 0,
+        "classes": [],
+        "elapsed_ms": 1534,
+        "suppressed_feelers": [],
+        "feeler_fallback": {
+          "triggered": false,
+          "reason": "insufficient_tool_context"
+        }
+      },
+      {
+        "number": 126,
+        "file": "DSC_0126.JPG",
+        "detection_count": 0,
+        "classes": [],
+        "elapsed_ms": 1518,
+        "suppressed_feelers": [],
+        "feeler_fallback": {
+          "triggered": false,
+          "reason": "insufficient_tool_context"
+        }
+      },
+      {
+        "number": 127,
+        "file": "DSC_0127.JPG",
+        "detection_count": 0,
+        "classes": [],
+        "elapsed_ms": 1378,
+        "suppressed_feelers": [],
+        "feeler_fallback": {
+          "triggered": false,
+          "reason": "insufficient_tool_context"
+        }
+      },
+      {
+        "number": 128,
+        "file": "DSC_0128.JPG",
+        "detection_count": 0,
+        "classes": [],
+        "elapsed_ms": 1616,
+        "suppressed_feelers": [],
+        "feeler_fallback": {
+          "triggered": false,
+          "reason": "insufficient_tool_context"
+        }
+      },
+      {
+        "number": 129,
+        "file": "DSC_0129.JPG",
+        "detection_count": 0,
+        "classes": [],
+        "elapsed_ms": 1713,
+        "suppressed_feelers": [],
+        "feeler_fallback": {
+          "triggered": false,
+          "reason": "insufficient_tool_context"
+        }
+      },
+      {
+        "number": 130,
+        "file": "DSC_0130.JPG",
+        "detection_count": 0,
+        "classes": [],
+        "elapsed_ms": 1668,
+        "suppressed_feelers": [],
+        "feeler_fallback": {
+          "triggered": false,
+          "reason": "insufficient_tool_context"
+        }
+      },
+      {
+        "number": 131,
+        "file": "DSC_0131.JPG",
+        "detection_count": 0,
+        "classes": [],
+        "elapsed_ms": 1658,
+        "suppressed_feelers": [],
+        "feeler_fallback": {
+          "triggered": false,
+          "reason": "insufficient_tool_context"
+        }
+      },
+      {
+        "number": 132,
+        "file": "DSC_0132.JPG",
+        "detection_count": 0,
+        "classes": [],
+        "elapsed_ms": 1722,
+        "suppressed_feelers": [],
+        "feeler_fallback": {
+          "triggered": false,
+          "reason": "insufficient_tool_context"
+        }
+      },
+      {
+        "number": 133,
+        "file": "DSC_0133.JPG",
+        "detection_count": 0,
+        "classes": [],
+        "elapsed_ms": 1850,
+        "suppressed_feelers": [],
+        "feeler_fallback": {
+          "triggered": false,
+          "reason": "insufficient_tool_context"
+        }
+      },
+      {
+        "number": 134,
+        "file": "DSC_0134.JPG",
+        "detection_count": 0,
+        "classes": [],
+        "elapsed_ms": 1515,
+        "suppressed_feelers": [],
+        "feeler_fallback": {
+          "triggered": false,
+          "reason": "insufficient_tool_context"
+        }
+      },
+      {
+        "number": 135,
+        "file": "DSC_0135.JPG",
+        "detection_count": 0,
+        "classes": [],
+        "elapsed_ms": 1706,
+        "suppressed_feelers": [],
+        "feeler_fallback": {
+          "triggered": false,
+          "reason": "insufficient_tool_context"
+        }
+      },
+      {
+        "number": 136,
+        "file": "DSC_0136.JPG",
+        "detection_count": 0,
+        "classes": [],
+        "elapsed_ms": 1721,
+        "suppressed_feelers": [],
+        "feeler_fallback": {
+          "triggered": false,
+          "reason": "insufficient_tool_context"
+        }
+      },
+      {
+        "number": 137,
+        "file": "DSC_0137.JPG",
+        "detection_count": 0,
+        "classes": [],
+        "elapsed_ms": 1541,
+        "suppressed_feelers": [],
+        "feeler_fallback": {
+          "triggered": false,
+          "reason": "insufficient_tool_context"
+        }
+      },
+      {
+        "number": 138,
+        "file": "DSC_0138.JPG",
+        "detection_count": 0,
+        "classes": [],
+        "elapsed_ms": 1743,
+        "suppressed_feelers": [],
+        "feeler_fallback": {
+          "triggered": false,
+          "reason": "insufficient_tool_context"
+        }
+      },
+      {
+        "number": 139,
+        "file": "DSC_0139.JPG",
+        "detection_count": 0,
+        "classes": [],
+        "elapsed_ms": 1856,
+        "suppressed_feelers": [],
+        "feeler_fallback": {
+          "triggered": false,
+          "reason": "insufficient_tool_context"
+        }
+      },
+      {
+        "number": 140,
+        "file": "DSC_0140.JPG",
+        "detection_count": 0,
+        "classes": [],
+        "elapsed_ms": 1449,
+        "suppressed_feelers": [],
+        "feeler_fallback": {
+          "triggered": false,
+          "reason": "insufficient_tool_context"
+        }
+      }
+    ]
+  }
+}
