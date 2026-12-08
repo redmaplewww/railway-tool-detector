@@ -38,6 +38,15 @@ docker compose up --build
 
 浏览器打开 <http://127.0.0.1:8091>，上传图片即可。CPU 推理，无需显卡。
 
+Dockerfile 默认使用国内镜像源（清华 PyPI、上海交大 PyTorch CPU 轮子）；海外环境可覆盖：
+
+```bash
+docker build \
+  --build-arg PIP_INDEX=https://pypi.org/simple \
+  --build-arg TORCH_INDEX=https://download.pytorch.org/whl/cpu \
+  -t railway-tool-detector .
+```
+
 ### 方式二：本地 Python
 
 要求 Python 3.10+。

@@ -1,6 +1,10 @@
 services:
   testbench:
-    build: .
+    build:
+      context: .
+      args:
+        PIP_INDEX: ${PIP_INDEX:-https://pypi.tuna.tsinghua.edu.cn/simple}
+        TORCH_INDEX: ${TORCH_INDEX:-https://mirror.sjtu.edu.cn/pytorch-wheels/cpu}
     image: railway-tool-detector:latest
     ports:
       - "8091:8000"
